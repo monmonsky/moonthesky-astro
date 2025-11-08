@@ -1,0 +1,77 @@
+---
+const currentYear = new Date().getFullYear();
+---
+
+<footer class="py-12 px-4 md:px-8 bg-[rgba(15,15,23,0.8)] border-t border-[color:var(--color-border-color)]">
+    <div class="max-w-[1140px] mx-auto">
+        <div class="grid grid-cols-1 md:grid-cols-4 gap-8 mb-8">
+            <!-- Column 1: Brand -->
+            <div>
+                <div class="flex flex-row items-center gap-[10px] mb-4">
+                    <div class="w-[32px] h-[32px] flex items-center justify-center rounded-full bg-[color:var(--color-primary)] border border-[rgba(120,8,255,0.2)]">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <circle cx="12" cy="12" r="10" stroke="white" stroke-width="2"/>
+                            <path d="M12 6L12 12L16 14" stroke="white" stroke-width="2" stroke-linecap="round"/>
+                        </svg>
+                    </div>
+                    <span class="text-white text-base font-semibold">MoonTheSky</span>
+                </div>
+                <p class="text-[color:var(--color-body)] text-sm">
+                    AI Consulting & Digital Transformation Partner
+                </p>
+            </div>
+
+            <!-- Column 2: Company -->
+            <div>
+                <h3 class="text-white font-semibold text-sm mb-4">Company</h3>
+                <div class="flex flex-col gap-y-2">
+                    <a href="/about" class="text-[color:var(--color-body)] hover:text-white transition-all text-sm">About</a>
+                    <a href="/services" class="text-[color:var(--color-body)] hover:text-white transition-all text-sm">Services</a>
+                    <a href="/contact" class="text-[color:var(--color-body)] hover:text-white transition-all text-sm">Contact</a>
+                </div>
+            </div>
+
+            <!-- Column 3: Services -->
+            <div>
+                <h3 class="text-white font-semibold text-sm mb-4">Services</h3>
+                <div class="flex flex-col gap-y-2">
+                    <a href="/services#consulting" class="text-[color:var(--color-body)] hover:text-white transition-all text-sm">AI Consulting</a>
+                    <a href="/services#implementation" class="text-[color:var(--color-body)] hover:text-white transition-all text-sm">AI Implementation</a>
+                    <a href="/services#integration" class="text-[color:var(--color-body)] hover:text-white transition-all text-sm">System Integration</a>
+                    <a href="/services#training" class="text-[color:var(--color-body)] hover:text-white transition-all text-sm">Training & Workshop</a>
+                </div>
+            </div>
+
+            <!-- Column 4: Connect -->
+            <div>
+                <h3 class="text-white font-semibold text-sm mb-4">Connect</h3>
+                <div class="flex flex-row gap-x-3 mb-4">
+                    <a href="#" class="w-8 h-8 rounded-full bg-[rgba(255,255,255,0.05)] hover:bg-[color:var(--color-primary)] flex items-center justify-center transition-all">
+                        <i class="fab fa-linkedin-in text-sm text-white"></i>
+                    </a>
+                    <a href="#" class="w-8 h-8 rounded-full bg-[rgba(255,255,255,0.05)] hover:bg-[color:var(--color-primary)] flex items-center justify-center transition-all">
+                        <i class="fab fa-twitter text-sm text-white"></i>
+                    </a>
+                    <a href="#" class="w-8 h-8 rounded-full bg-[rgba(255,255,255,0.05)] hover:bg-[color:var(--color-primary)] flex items-center justify-center transition-all">
+                        <i class="fab fa-instagram text-sm text-white"></i>
+                    </a>
+                </div>
+                <p class="text-[color:var(--color-body)] text-sm">
+                    Email: hello@moonthesky.com
+                </p>
+            </div>
+        </div>
+
+        <div class="border-t border-[color:var(--color-border-color)] pt-8">
+            <div class="flex flex-col md:flex-row justify-between items-center gap-y-4">
+                <p class="text-[color:var(--color-body)] text-sm">
+                    &copy; {currentYear} MoonTheSky. All rights reserved.
+                </p>
+                <div class="flex flex-row gap-x-6">
+                    <a href="#" class="text-[color:var(--color-body)] hover:text-white transition-all text-sm">Privacy Policy</a>
+                    <a href="#" class="text-[color:var(--color-body)] hover:text-white transition-all text-sm">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</footer>

@@ -1,0 +1,102 @@
+---
+const currentPath = Astro.url.pathname;
+---
+
+<nav class="fixed top-0 w-full z-50 px-4 md:px-8 lg:px-8 pt-4 md:pt-6 lg:pt-6">
+    <div class="mx-auto w-full md:max-w-[768px] lg:max-w-[1140px]">
+        <div class="relative flex flex-row justify-between items-center px-2.5 py-2.5 bg-[color:var(--color-nav)] backdrop-blur-xl navbar-shadow rounded-full overflow-hidden" style="backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px);">
+
+            <!-- Desktop: Logo + Menu -->
+            <div class="relative hidden md:flex flex-row gap-x-6">
+                <!-- Logo -->
+                <a href="/" class="flex flex-row items-center gap-[10px] group">
+                    <div class="w-[36px] h-[36px] flex items-center justify-center rounded-lg bg-gradient-to-br from-[#7808ff] to-[#b84dff] relative overflow-hidden transition-all duration-300 group-hover:scale-105">
+                        <!-- Animated background glow -->
+                        <div class="absolute inset-0 bg-gradient-to-br from-white/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+
+                        <!-- Moon and Stars Icon -->
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" class="relative z-10">
+                            <!-- Crescent Moon -->
+                            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" fill="white" opacity="0.9"/>
+                            <!-- Stars -->
+                            <circle cx="19" cy="6" r="1" fill="white"/>
+                            <circle cx="16" cy="4" r="0.5" fill="white" opacity="0.7"/>
+                            <circle cx="21" cy="8" r="0.5" fill="white" opacity="0.7"/>
+                        </svg>
+                    </div>
+                    <div class="flex flex-col -gap-1">
+                        <span class="text-white text-base font-bold tracking-tight leading-none">MoonTheSky</span>
+                        <span class="text-[color:var(--color-accent-orange)] text-[10px] font-semibold uppercase tracking-wider leading-none">AI Solutions</span>
+                    </div>
+                </a>
+
+                <!-- Nav Items -->
+                <div class="flex flex-row gap-x-6 items-center">
+                    <a href="/" class={`text-sm transition-all ${currentPath === '/' ? 'text-white' : 'text-[color:var(--color-body)] hover:text-white'}`}>Home</a>
+                    <a href="/services" class={`text-sm transition-all ${currentPath === '/services' ? 'text-white' : 'text-[color:var(--color-body)] hover:text-white'}`}>Services</a>
+                    <a href="/case-studies" class={`text-sm transition-all ${currentPath === '/case-studies' ? 'text-white' : 'text-[color:var(--color-body)] hover:text-white'}`}>Case Studies</a>
+                    <a href="/pricing" class={`text-sm transition-all ${currentPath === '/pricing' ? 'text-white' : 'text-[color:var(--color-body)] hover:text-white'}`}>Pricing</a>
+                    <a href="/blog" class={`text-sm transition-all ${currentPath === '/blog' ? 'text-white' : 'text-[color:var(--color-body)] hover:text-white'}`}>Blog</a>
+                    <a href="/about" class={`text-sm transition-all ${currentPath === '/about' ? 'text-white' : 'text-[color:var(--color-body)] hover:text-white'}`}>About</a>
+                    <a href="/contact" class={`text-sm transition-all ${currentPath === '/contact' ? 'text-white' : 'text-[color:var(--color-body)] hover:text-white'}`}>Contact</a>
+                </div>
+            </div>
+
+            <!-- Desktop: CTA Button -->
+            <div class="hidden md:block">
+                <a href="/contact" class="px-4 py-2 bg-[color:var(--color-primary)] text-white text-sm font-medium rounded-full hover:bg-[color:var(--color-primary-hover)] transition-all btn-primary-shadow">
+                    Get Started
+                </a>
+            </div>
+
+            <!-- Mobile: Logo -->
+            <a href="/" class="flex md:hidden flex-row items-center gap-[10px]">
+                <div class="w-[36px] h-[36px] flex items-center justify-center rounded-lg bg-gradient-to-br from-[#7808ff] to-[#b84dff] relative overflow-hidden">
+                    <!-- Moon and Stars Icon -->
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <!-- Crescent Moon -->
+                        <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" fill="white" opacity="0.9"/>
+                        <!-- Stars -->
+                        <circle cx="19" cy="6" r="1" fill="white"/>
+                        <circle cx="16" cy="4" r="0.5" fill="white" opacity="0.7"/>
+                        <circle cx="21" cy="8" r="0.5" fill="white" opacity="0.7"/>
+                    </svg>
+                </div>
+                <div class="flex flex-col -gap-1">
+                    <span class="text-white text-base font-bold tracking-tight leading-none">MoonTheSky</span>
+                    <span class="text-[color:var(--color-accent-orange)] text-[10px] font-semibold uppercase tracking-wider leading-none">AI Solutions</span>
+                </div>
+            </a>
+
+            <!-- Mobile: Menu Button -->
+            <button id="mobile-menu-btn" class="md:hidden px-4 py-2 text-white">
+                <i class="fas fa-bars text-lg"></i>
+            </button>
+        </div>
+
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden md:hidden mt-2 bg-[color:var(--color-nav)] backdrop-blur-xl rounded-2xl overflow-hidden navbar-shadow" style="backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px);">
+            <div class="flex flex-col p-4 gap-y-2">
+                <a href="/" class={`px-4 py-2 rounded-lg text-sm transition-all ${currentPath === '/' ? 'bg-[rgba(120,8,255,0.2)] text-white' : 'text-[color:var(--color-body)] hover:bg-[rgba(255,255,255,0.05)] hover:text-white'}`}>Home</a>
+                <a href="/services" class={`px-4 py-2 rounded-lg text-sm transition-all ${currentPath === '/services' ? 'bg-[rgba(120,8,255,0.2)] text-white' : 'text-[color:var(--color-body)] hover:bg-[rgba(255,255,255,0.05)] hover:text-white'}`}>Services</a>
+                <a href="/case-studies" class={`px-4 py-2 rounded-lg text-sm transition-all ${currentPath === '/case-studies' ? 'bg-[rgba(120,8,255,0.2)] text-white' : 'text-[color:var(--color-body)] hover:bg-[rgba(255,255,255,0.05)] hover:text-white'}`}>Case Studies</a>
+                <a href="/pricing" class={`px-4 py-2 rounded-lg text-sm transition-all ${currentPath === '/pricing' ? 'bg-[rgba(120,8,255,0.2)] text-white' : 'text-[color:var(--color-body)] hover:bg-[rgba(255,255,255,0.05)] hover:text-white'}`}>Pricing</a>
+                <a href="/blog" class={`px-4 py-2 rounded-lg text-sm transition-all ${currentPath === '/blog' ? 'bg-[rgba(120,8,255,0.2)] text-white' : 'text-[color:var(--color-body)] hover:bg-[rgba(255,255,255,0.05)] hover:text-white'}`}>Blog</a>
+                <a href="/about" class={`px-4 py-2 rounded-lg text-sm transition-all ${currentPath === '/about' ? 'bg-[rgba(120,8,255,0.2)] text-white' : 'text-[color:var(--color-body)] hover:bg-[rgba(255,255,255,0.05)] hover:text-white'}`}>About</a>
+                <a href="/contact" class={`px-4 py-2 rounded-lg text-sm transition-all ${currentPath === '/contact' ? 'bg-[rgba(120,8,255,0.2)] text-white' : 'text-[color:var(--color-body)] hover:bg-[rgba(255,255,255,0.05)] hover:text-white'}`}>Contact</a>
+                <a href="/contact" class="mt-2 px-4 py-2 bg-[color:var(--color-primary)] text-white text-sm font-medium rounded-full hover:bg-[color:var(--color-primary-hover)] transition-all text-center">
+                    Get Started
+                </a>
+            </div>
+        </div>
+    </div>
+</nav>
+
+<script>
+    const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+    const mobileMenu = document.getElementById('mobile-menu');
+
+    mobileMenuBtn?.addEventListener('click', () => {
+        mobileMenu?.classList.toggle('hidden');
+    });
+</script>

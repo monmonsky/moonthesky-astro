@@ -1,0 +1,604 @@
+---
+import Layout from '../layouts/Layout.astro';
+import Navbar from '../components/Navbar.astro';
+import Footer from '../components/Footer.astro';
+---
+
+<Layout title="Our Services - MoonTheSky" description="Explore MoonTheSky's comprehensive AI consulting, development, and digital transformation services">
+    <Navbar />
+
+    <!-- Hero Section -->
+    <section class="relative pt-32 md:pt-40 lg:pt-48 pb-12 md:pb-20 px-4 md:px-8 overflow-hidden">
+        <!-- Background Gradient -->
+        <div class="absolute inset-0 hero-gradient"></div>
+
+        <div class="relative max-w-[1140px] mx-auto">
+            <div class="text-center mb-12">
+                <div class="inline-flex items-center gap-x-2 px-4 py-2 rounded-full border border-border-color bg-secondary mb-6">
+                    <i class="fas fa-briefcase text-primary text-sm"></i>
+                    <span class="text-sm text-body">Our Services</span>
+                </div>
+
+                <h1 class="text-4xl md:text-6xl lg:text-display-2xl font-bold mb-6 leading-tight heading-gradient">
+                    Comprehensive AI Solutions<br>
+                    for Modern Businesses
+                </h1>
+                <p class="text-base md:text-lg lg:text-xl text-body max-w-3xl mx-auto leading-relaxed">
+                    From strategic consulting to full-scale implementation, we provide end-to-end AI services<br class="hidden md:block">
+                    that drive measurable business outcomes and sustainable growth.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Overview Grid -->
+    <section class="py-20 px-4 md:px-8 bg-section-bg">
+        <div class="max-w-[1140px] mx-auto">
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                <!-- AI Consulting Card -->
+                <div class="bg-card-bg border border-border-color rounded-xl p-8 card-hover">
+                    <div class="w-16 h-16 bg-primary/10 rounded-full flex items-center justify-center mb-6">
+                        <i class="fas fa-lightbulb text-primary text-2xl"></i>
+                    </div>
+                    <h3 class="text-heading font-semibold text-2xl mb-4">AI Consulting</h3>
+                    <p class="text-body mb-6 leading-relaxed">
+                        Strategic guidance to help you navigate AI adoption, from readiness assessment to implementation roadmap.
+                    </p>
+                    <a href="#consulting" class="inline-flex items-center gap-x-2 text-primary hover:text-primary-hover transition-all">
+                        <span class="font-medium">Learn more</span>
+                        <i class="fas fa-arrow-down text-sm"></i>
+                    </a>
+                </div>
+
+                <!-- AI Development Card -->
+                <div class="bg-card-bg border border-border-color rounded-xl p-8 card-hover">
+                    <div class="w-16 h-16 bg-accent-orange/10 rounded-full flex items-center justify-center mb-6">
+                        <i class="fas fa-code text-accent-orange text-2xl"></i>
+                    </div>
+                    <h3 class="text-heading font-semibold text-2xl mb-4">AI Development</h3>
+                    <p class="text-body mb-6 leading-relaxed">
+                        Custom machine learning models and AI solutions tailored to solve your specific business challenges.
+                    </p>
+                    <a href="#development" class="inline-flex items-center gap-x-2 text-accent-orange hover:opacity-80 transition-all">
+                        <span class="font-medium">Learn more</span>
+                        <i class="fas fa-arrow-down text-sm"></i>
+                    </a>
+                </div>
+
+                <!-- Digital Transformation Card -->
+                <div class="bg-card-bg border border-border-color rounded-xl p-8 card-hover">
+                    <div class="w-16 h-16 bg-primary/10 rounded-full flex items-center justify-center mb-6">
+                        <i class="fas fa-sync-alt text-primary text-2xl"></i>
+                    </div>
+                    <h3 class="text-heading font-semibold text-2xl mb-4">Digital Transformation</h3>
+                    <p class="text-body mb-6 leading-relaxed">
+                        Modernize your operations with intelligent automation, cloud migration, and process optimization.
+                    </p>
+                    <a href="#transformation" class="inline-flex items-center gap-x-2 text-primary hover:text-primary-hover transition-all">
+                        <span class="font-medium">Learn more</span>
+                        <i class="fas fa-arrow-down text-sm"></i>
+                    </a>
+                </div>
+
+                <!-- Training & Workshop Card -->
+                <div class="bg-card-bg border border-border-color rounded-xl p-8 card-hover">
+                    <div class="w-16 h-16 bg-accent-orange/10 rounded-full flex items-center justify-center mb-6">
+                        <i class="fas fa-chalkboard-teacher text-accent-orange text-2xl"></i>
+                    </div>
+                    <h3 class="text-heading font-semibold text-2xl mb-4">Training & Workshop</h3>
+                    <p class="text-body mb-6 leading-relaxed">
+                        Empower your team with AI literacy, hands-on workshops, and technical training programs.
+                    </p>
+                    <a href="#training" class="inline-flex items-center gap-x-2 text-accent-orange hover:opacity-80 transition-all">
+                        <span class="font-medium">Learn more</span>
+                        <i class="fas fa-arrow-down text-sm"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- AI Consulting Detail Section -->
+    <section id="consulting" class="py-20 px-4 md:px-8">
+        <div class="max-w-[1140px] mx-auto">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-start">
+                <div>
+                    <span class="text-accent-orange text-sm font-semibold uppercase tracking-wide">AI CONSULTING</span>
+                    <h2 class="text-3xl md:text-4xl font-bold mb-6 mt-4 heading-gradient">
+                        Strategic AI Roadmap<br>
+                        for Business Growth
+                    </h2>
+                    <p class="text-body text-lg mb-6 leading-relaxed">
+                        Our AI consulting services help you identify opportunities, assess readiness, and build a strategic roadmap that aligns AI initiatives with your business objectives.
+                    </p>
+                    <p class="text-body mb-8 leading-relaxed">
+                        We don't just recommend technology—we partner with you to ensure successful AI adoption through careful planning, stakeholder alignment, and measurable KPIs.
+                    </p>
+
+                    <div class="bg-card-bg border border-border-color rounded-xl p-6 mb-6">
+                        <h4 class="text-heading font-semibold mb-4">What's Included:</h4>
+                        <ul class="space-y-3">
+                            <li class="flex items-start gap-x-3">
+                                <i class="fas fa-check-circle text-primary text-lg mt-0.5"></i>
+                                <div>
+                                    <strong class="text-heading">AI Readiness Assessment</strong>
+                                    <p class="text-body text-sm mt-1">Evaluate your current infrastructure, data maturity, and organizational readiness</p>
+                                </div>
+                            </li>
+                            <li class="flex items-start gap-x-3">
+                                <i class="fas fa-check-circle text-primary text-lg mt-0.5"></i>
+                                <div>
+                                    <strong class="text-heading">Use Case Identification</strong>
+                                    <p class="text-body text-sm mt-1">Discover high-impact AI opportunities specific to your industry and business</p>
+                                </div>
+                            </li>
+                            <li class="flex items-start gap-x-3">
+                                <i class="fas fa-check-circle text-primary text-lg mt-0.5"></i>
+                                <div>
+                                    <strong class="text-heading">ROI Modeling</strong>
+                                    <p class="text-body text-sm mt-1">Build business cases with clear cost-benefit analysis and expected outcomes</p>
+                                </div>
+                            </li>
+                            <li class="flex items-start gap-x-3">
+                                <i class="fas fa-check-circle text-primary text-lg mt-0.5"></i>
+                                <div>
+                                    <strong class="text-heading">Implementation Roadmap</strong>
+                                    <p class="text-body text-sm mt-1">Detailed plan with timelines, milestones, and resource requirements</p>
+                                </div>
+                            </li>
+                            <li class="flex items-start gap-x-3">
+                                <i class="fas fa-check-circle text-primary text-lg mt-0.5"></i>
+                                <div>
+                                    <strong class="text-heading">Technology Stack Selection</strong>
+                                    <p class="text-body text-sm mt-1">Recommendations on tools, platforms, and vendors that fit your needs</p>
+                                </div>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="lg:sticky lg:top-24">
+                    <div class="bg-card-bg border border-border-color rounded-xl p-8">
+                        <h4 class="text-heading font-semibold text-xl mb-6">Typical Deliverables</h4>
+                        <div class="space-y-4">
+                            <div class="flex items-start gap-3">
+                                <div class="w-10 h-10 bg-primary/10 rounded-lg flex items-center justify-center flex-shrink-0">
+                                    <i class="fas fa-file-alt text-primary"></i>
+                                </div>
+                                <div>
+                                    <p class="text-heading font-medium">AI Readiness Report</p>
+                                    <p class="text-body text-sm">Comprehensive assessment with gap analysis</p>
+                                </div>
+                            </div>
+                            <div class="flex items-start gap-3">
+                                <div class="w-10 h-10 bg-primary/10 rounded-lg flex items-center justify-center flex-shrink-0">
+                                    <i class="fas fa-map text-primary"></i>
+                                </div>
+                                <div>
+                                    <p class="text-heading font-medium">Strategic Roadmap</p>
+                                    <p class="text-body text-sm">3-12 month implementation plan</p>
+                                </div>
+                            </div>
+                            <div class="flex items-start gap-3">
+                                <div class="w-10 h-10 bg-primary/10 rounded-lg flex items-center justify-center flex-shrink-0">
+                                    <i class="fas fa-chart-bar text-primary"></i>
+                                </div>
+                                <div>
+                                    <p class="text-heading font-medium">ROI Analysis</p>
+                                    <p class="text-body text-sm">Financial models and business case</p>
+                                </div>
+                            </div>
+                            <div class="flex items-start gap-3">
+                                <div class="w-10 h-10 bg-primary/10 rounded-lg flex items-center justify-center flex-shrink-0">
+                                    <i class="fas fa-users text-primary"></i>
+                                </div>
+                                <div>
+                                    <p class="text-heading font-medium">Stakeholder Workshop</p>
+                                    <p class="text-body text-sm">Executive presentations and Q&A sessions</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="mt-8 pt-6 border-t border-border-color">
+                            <p class="text-body text-sm mb-4">Typical Timeline: <span class="text-heading font-semibold">2-4 weeks</span></p>
+                            <a href="/contact" class="w-full inline-flex items-center justify-center px-6 py-3 bg-primary text-heading font-semibold rounded-lg btn-primary-shadow hover:bg-primary-hover hover:btn-primary-shadow-hover transition-all">
+                                Request Consultation
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- AI Development Detail Section -->
+    <section id="development" class="py-20 px-4 md:px-8 bg-section-bg">
+        <div class="max-w-[1140px] mx-auto">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-start">
+                <div class="order-2 lg:order-1 lg:sticky lg:top-24">
+                    <div class="bg-card-bg border border-border-color rounded-xl p-8">
+                        <h4 class="text-heading font-semibold text-xl mb-6">Technologies We Use</h4>
+                        <div class="grid grid-cols-2 gap-4 mb-6">
+                            <div class="bg-secondary rounded-lg p-4 text-center">
+                                <i class="fab fa-python text-3xl text-accent-orange mb-2"></i>
+                                <p class="text-heading text-sm font-medium">Python</p>
+                            </div>
+                            <div class="bg-secondary rounded-lg p-4 text-center">
+                                <i class="fas fa-brain text-3xl text-primary mb-2"></i>
+                                <p class="text-heading text-sm font-medium">TensorFlow</p>
+                            </div>
+                            <div class="bg-secondary rounded-lg p-4 text-center">
+                                <i class="fas fa-fire text-3xl text-accent-orange mb-2"></i>
+                                <p class="text-heading text-sm font-medium">PyTorch</p>
+                            </div>
+                            <div class="bg-secondary rounded-lg p-4 text-center">
+                                <i class="fas fa-cloud text-3xl text-primary mb-2"></i>
+                                <p class="text-heading text-sm font-medium">AWS/GCP</p>
+                            </div>
+                        </div>
+
+                        <div class="space-y-4">
+                            <div class="flex items-start gap-3">
+                                <div class="w-10 h-10 bg-accent-orange/10 rounded-lg flex items-center justify-center flex-shrink-0">
+                                    <i class="fas fa-flask text-accent-orange"></i>
+                                </div>
+                                <div>
+                                    <p class="text-heading font-medium">Proof of Concept</p>
+                                    <p class="text-body text-sm">Validate feasibility with quick prototypes</p>
+                                </div>
+                            </div>
+                            <div class="flex items-start gap-3">
+                                <div class="w-10 h-10 bg-accent-orange/10 rounded-lg flex items-center justify-center flex-shrink-0">
+                                    <i class="fas fa-cogs text-accent-orange"></i>
+                                </div>
+                                <div>
+                                    <p class="text-heading font-medium">Production Deployment</p>
+                                    <p class="text-body text-sm">Scalable, production-ready systems</p>
+                                </div>
+                            </div>
+                            <div class="flex items-start gap-3">
+                                <div class="w-10 h-10 bg-accent-orange/10 rounded-lg flex items-center justify-center flex-shrink-0">
+                                    <i class="fas fa-sync text-accent-orange"></i>
+                                </div>
+                                <div>
+                                    <p class="text-heading font-medium">Continuous Improvement</p>
+                                    <p class="text-body text-sm">Model monitoring and optimization</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="mt-8 pt-6 border-t border-border-color">
+                            <p class="text-body text-sm mb-4">Typical Timeline: <span class="text-heading font-semibold">4-12 weeks</span></p>
+                            <a href="/contact" class="w-full inline-flex items-center justify-center px-6 py-3 bg-primary text-heading font-semibold rounded-lg btn-primary-shadow hover:bg-primary-hover hover:btn-primary-shadow-hover transition-all">
+                                Discuss Your Project
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="order-1 lg:order-2">
+                    <span class="text-accent-orange text-sm font-semibold uppercase tracking-wide">AI DEVELOPMENT</span>
+                    <h2 class="text-3xl md:text-4xl font-bold mb-6 mt-4 heading-gradient">
+                        Custom AI Solutions<br>
+                        Built for Scale
+                    </h2>
+                    <p class="text-body text-lg mb-6 leading-relaxed">
+                        We build production-ready AI systems that solve real business problems. From machine learning models to computer vision and NLP applications, our solutions are designed for performance and scalability.
+                    </p>
+
+                    <div class="bg-card-bg border border-border-color rounded-xl p-6 mb-6">
+                        <h4 class="text-heading font-semibold mb-4">Core Capabilities:</h4>
+                        <ul class="space-y-3">
+                            <li class="flex items-start gap-x-3">
+                                <i class="fas fa-check-circle text-accent-orange text-lg mt-0.5"></i>
+                                <div>
+                                    <strong class="text-heading">Machine Learning Models</strong>
+                                    <p class="text-body text-sm mt-1">Classification, regression, clustering, and recommendation systems</p>
+                                </div>
+                            </li>
+                            <li class="flex items-start gap-x-3">
+                                <i class="fas fa-check-circle text-accent-orange text-lg mt-0.5"></i>
+                                <div>
+                                    <strong class="text-heading">Natural Language Processing</strong>
+                                    <p class="text-body text-sm mt-1">Sentiment analysis, chatbots, text classification, and named entity recognition</p>
+                                </div>
+                            </li>
+                            <li class="flex items-start gap-x-3">
+                                <i class="fas fa-check-circle text-accent-orange text-lg mt-0.5"></i>
+                                <div>
+                                    <strong class="text-heading">Computer Vision</strong>
+                                    <p class="text-body text-sm mt-1">Image classification, object detection, facial recognition, and OCR</p>
+                                </div>
+                            </li>
+                            <li class="flex items-start gap-x-3">
+                                <i class="fas fa-check-circle text-accent-orange text-lg mt-0.5"></i>
+                                <div>
+                                    <strong class="text-heading">Predictive Analytics</strong>
+                                    <p class="text-body text-sm mt-1">Forecasting, anomaly detection, and time-series analysis</p>
+                                </div>
+                            </li>
+                            <li class="flex items-start gap-x-3">
+                                <i class="fas fa-check-circle text-accent-orange text-lg mt-0.5"></i>
+                                <div>
+                                    <strong class="text-heading">MLOps & Deployment</strong>
+                                    <p class="text-body text-sm mt-1">Model versioning, monitoring, A/B testing, and continuous deployment</p>
+                                </div>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Digital Transformation Detail Section -->
+    <section id="transformation" class="py-20 px-4 md:px-8">
+        <div class="max-w-[1140px] mx-auto">
+            <div class="text-center mb-12">
+                <span class="text-accent-orange text-sm font-semibold uppercase tracking-wide">DIGITAL TRANSFORMATION</span>
+                <h2 class="text-3xl md:text-4xl font-bold mb-6 mt-4 heading-gradient">
+                    Modernize Your Operations<br>
+                    with Intelligent Automation
+                </h2>
+                <p class="text-body text-lg max-w-3xl mx-auto leading-relaxed">
+                    Transform legacy systems into modern, efficient operations through automation, cloud migration, and process optimization powered by AI.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mb-12">
+                <!-- Transformation Service 1 -->
+                <div class="bg-card-bg border border-border-color rounded-xl p-6">
+                    <div class="w-12 h-12 bg-primary/10 rounded-lg flex items-center justify-center mb-4">
+                        <i class="fas fa-robot text-primary text-xl"></i>
+                    </div>
+                    <h3 class="text-heading font-semibold text-lg mb-3">Process Automation</h3>
+                    <p class="text-body text-sm mb-4">
+                        Automate repetitive tasks with RPA and intelligent workflows to free up your team for strategic work.
+                    </p>
+                    <ul class="space-y-2">
+                        <li class="flex items-start gap-2">
+                            <i class="fas fa-check text-primary text-xs mt-1"></i>
+                            <span class="text-body text-xs">Robotic Process Automation (RPA)</span>
+                        </li>
+                        <li class="flex items-start gap-2">
+                            <i class="fas fa-check text-primary text-xs mt-1"></i>
+                            <span class="text-body text-xs">Workflow orchestration</span>
+                        </li>
+                        <li class="flex items-start gap-2">
+                            <i class="fas fa-check text-primary text-xs mt-1"></i>
+                            <span class="text-body text-xs">Document processing</span>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Transformation Service 2 -->
+                <div class="bg-card-bg border border-border-color rounded-xl p-6">
+                    <div class="w-12 h-12 bg-accent-orange/10 rounded-lg flex items-center justify-center mb-4">
+                        <i class="fas fa-cloud-upload-alt text-accent-orange text-xl"></i>
+                    </div>
+                    <h3 class="text-heading font-semibold text-lg mb-3">Cloud Migration</h3>
+                    <p class="text-body text-sm mb-4">
+                        Move to cloud infrastructure for better scalability, reliability, and cost efficiency.
+                    </p>
+                    <ul class="space-y-2">
+                        <li class="flex items-start gap-2">
+                            <i class="fas fa-check text-accent-orange text-xs mt-1"></i>
+                            <span class="text-body text-xs">AWS, GCP, Azure migration</span>
+                        </li>
+                        <li class="flex items-start gap-2">
+                            <i class="fas fa-check text-accent-orange text-xs mt-1"></i>
+                            <span class="text-body text-xs">Containerization with Docker/K8s</span>
+                        </li>
+                        <li class="flex items-start gap-2">
+                            <i class="fas fa-check text-accent-orange text-xs mt-1"></i>
+                            <span class="text-body text-xs">Serverless architecture</span>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Transformation Service 3 -->
+                <div class="bg-card-bg border border-border-color rounded-xl p-6">
+                    <div class="w-12 h-12 bg-primary/10 rounded-lg flex items-center justify-center mb-4">
+                        <i class="fas fa-database text-primary text-xl"></i>
+                    </div>
+                    <h3 class="text-heading font-semibold text-lg mb-3">Data Modernization</h3>
+                    <p class="text-body text-sm mb-4">
+                        Build modern data infrastructure to unlock insights and enable AI initiatives.
+                    </p>
+                    <ul class="space-y-2">
+                        <li class="flex items-start gap-2">
+                            <i class="fas fa-check text-primary text-xs mt-1"></i>
+                            <span class="text-body text-xs">Data warehouse setup</span>
+                        </li>
+                        <li class="flex items-start gap-2">
+                            <i class="fas fa-check text-primary text-xs mt-1"></i>
+                            <span class="text-body text-xs">ETL pipeline development</span>
+                        </li>
+                        <li class="flex items-start gap-2">
+                            <i class="fas fa-check text-primary text-xs mt-1"></i>
+                            <span class="text-body text-xs">Data governance & security</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Training & Workshop Detail Section -->
+    <section id="training" class="py-20 px-4 md:px-8 bg-section-bg">
+        <div class="max-w-[1140px] mx-auto">
+            <div class="text-center mb-12">
+                <span class="text-accent-orange text-sm font-semibold uppercase tracking-wide">TRAINING & WORKSHOP</span>
+                <h2 class="text-3xl md:text-4xl font-bold mb-6 mt-4 heading-gradient">
+                    Empower Your Team<br>
+                    with AI Knowledge
+                </h2>
+                <p class="text-body text-lg max-w-3xl mx-auto leading-relaxed">
+                    Build internal AI capabilities through comprehensive training programs designed for business leaders, developers, and data teams.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                <!-- Training Program 1 -->
+                <div class="bg-card-bg border border-border-color rounded-xl p-8">
+                    <div class="flex items-start gap-4 mb-6">
+                        <div class="w-12 h-12 bg-primary/10 rounded-lg flex items-center justify-center flex-shrink-0">
+                            <i class="fas fa-user-tie text-primary text-xl"></i>
+                        </div>
+                        <div>
+                            <h3 class="text-heading font-semibold text-xl mb-2">AI for Business Leaders</h3>
+                            <p class="text-body text-sm">1-2 day workshop</p>
+                        </div>
+                    </div>
+                    <p class="text-body mb-4 leading-relaxed">
+                        Executive-level training on AI strategy, use cases, and business transformation. Learn how to identify opportunities and build a data-driven culture.
+                    </p>
+                    <ul class="space-y-2">
+                        <li class="flex items-start gap-2">
+                            <i class="fas fa-circle text-primary text-xs mt-1.5"></i>
+                            <span class="text-body text-sm">AI landscape and trends</span>
+                        </li>
+                        <li class="flex items-start gap-2">
+                            <i class="fas fa-circle text-primary text-xs mt-1.5"></i>
+                            <span class="text-body text-sm">Building AI strategy and roadmap</span>
+                        </li>
+                        <li class="flex items-start gap-2">
+                            <i class="fas fa-circle text-primary text-xs mt-1.5"></i>
+                            <span class="text-body text-sm">Change management and adoption</span>
+                        </li>
+                        <li class="flex items-start gap-2">
+                            <i class="fas fa-circle text-primary text-xs mt-1.5"></i>
+                            <span class="text-body text-sm">Ethics and responsible AI</span>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Training Program 2 -->
+                <div class="bg-card-bg border border-border-color rounded-xl p-8">
+                    <div class="flex items-start gap-4 mb-6">
+                        <div class="w-12 h-12 bg-accent-orange/10 rounded-lg flex items-center justify-center flex-shrink-0">
+                            <i class="fas fa-code text-accent-orange text-xl"></i>
+                        </div>
+                        <div>
+                            <h3 class="text-heading font-semibold text-xl mb-2">Machine Learning for Developers</h3>
+                            <p class="text-body text-sm">3-5 day intensive course</p>
+                        </div>
+                    </div>
+                    <p class="text-body mb-4 leading-relaxed">
+                        Hands-on technical training for developers to build, train, and deploy ML models. From fundamentals to production deployment.
+                    </p>
+                    <ul class="space-y-2">
+                        <li class="flex items-start gap-2">
+                            <i class="fas fa-circle text-accent-orange text-xs mt-1.5"></i>
+                            <span class="text-body text-sm">ML fundamentals and algorithms</span>
+                        </li>
+                        <li class="flex items-start gap-2">
+                            <i class="fas fa-circle text-accent-orange text-xs mt-1.5"></i>
+                            <span class="text-body text-sm">Python, TensorFlow, PyTorch</span>
+                        </li>
+                        <li class="flex items-start gap-2">
+                            <i class="fas fa-circle text-accent-orange text-xs mt-1.5"></i>
+                            <span class="text-body text-sm">Model training and optimization</span>
+                        </li>
+                        <li class="flex items-start gap-2">
+                            <i class="fas fa-circle text-accent-orange text-xs mt-1.5"></i>
+                            <span class="text-body text-sm">Deployment and MLOps</span>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Training Program 3 -->
+                <div class="bg-card-bg border border-border-color rounded-xl p-8">
+                    <div class="flex items-start gap-4 mb-6">
+                        <div class="w-12 h-12 bg-primary/10 rounded-lg flex items-center justify-center flex-shrink-0">
+                            <i class="fas fa-chart-line text-primary text-xl"></i>
+                        </div>
+                        <div>
+                            <h3 class="text-heading font-semibold text-xl mb-2">Data Science Bootcamp</h3>
+                            <p class="text-body text-sm">1-2 week program</p>
+                        </div>
+                    </div>
+                    <p class="text-body mb-4 leading-relaxed">
+                        Comprehensive program covering data analysis, visualization, statistical modeling, and predictive analytics for data professionals.
+                    </p>
+                    <ul class="space-y-2">
+                        <li class="flex items-start gap-2">
+                            <i class="fas fa-circle text-primary text-xs mt-1.5"></i>
+                            <span class="text-body text-sm">Python for data science</span>
+                        </li>
+                        <li class="flex items-start gap-2">
+                            <i class="fas fa-circle text-primary text-xs mt-1.5"></i>
+                            <span class="text-body text-sm">Exploratory data analysis</span>
+                        </li>
+                        <li class="flex items-start gap-2">
+                            <i class="fas fa-circle text-primary text-xs mt-1.5"></i>
+                            <span class="text-body text-sm">Statistical modeling</span>
+                        </li>
+                        <li class="flex items-start gap-2">
+                            <i class="fas fa-circle text-primary text-xs mt-1.5"></i>
+                            <span class="text-body text-sm">Real-world case studies</span>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Training Program 4 -->
+                <div class="bg-card-bg border border-border-color rounded-xl p-8">
+                    <div class="flex items-start gap-4 mb-6">
+                        <div class="w-12 h-12 bg-accent-orange/10 rounded-lg flex items-center justify-center flex-shrink-0">
+                            <i class="fas fa-users text-accent-orange text-xl"></i>
+                        </div>
+                        <div>
+                            <h3 class="text-heading font-semibold text-xl mb-2">Custom Team Training</h3>
+                            <p class="text-body text-sm">Flexible duration</p>
+                        </div>
+                    </div>
+                    <p class="text-body mb-4 leading-relaxed">
+                        Tailored training programs designed specifically for your team's needs, technology stack, and business objectives.
+                    </p>
+                    <ul class="space-y-2">
+                        <li class="flex items-start gap-2">
+                            <i class="fas fa-circle text-accent-orange text-xs mt-1.5"></i>
+                            <span class="text-body text-sm">Custom curriculum development</span>
+                        </li>
+                        <li class="flex items-start gap-2">
+                            <i class="fas fa-circle text-accent-orange text-xs mt-1.5"></i>
+                            <span class="text-body text-sm">On-site or remote delivery</span>
+                        </li>
+                        <li class="flex items-start gap-2">
+                            <i class="fas fa-circle text-accent-orange text-xs mt-1.5"></i>
+                            <span class="text-body text-sm">Hands-on workshops</span>
+                        </li>
+                        <li class="flex items-start gap-2">
+                            <i class="fas fa-circle text-accent-orange text-xs mt-1.5"></i>
+                            <span class="text-body text-sm">Post-training support</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="py-20 px-4 md:px-8">
+        <div class="max-w-[1140px] mx-auto">
+            <div class="bg-card-bg border border-border-color rounded-2xl p-12 md:p-16 text-center">
+                <h2 class="text-3xl md:text-4xl lg:text-5xl font-bold heading-gradient mb-6">
+                    Ready to Get Started?
+                </h2>
+                <p class="text-body text-base md:text-lg mb-8 max-w-3xl mx-auto">
+                    Let's discuss which service is right for your business. Schedule a free consultation to explore your options.
+                </p>
+                <div class="flex flex-col sm:flex-row items-center justify-center gap-4">
+                    <a href="/contact" class="w-full sm:w-auto px-8 py-3.5 bg-primary text-heading text-base font-semibold rounded-lg btn-primary-shadow hover:bg-primary-hover hover:btn-primary-shadow-hover transition-all text-center">
+                        Schedule Consultation
+                    </a>
+                    <a href="/about" class="w-full sm:w-auto px-8 py-3.5 text-heading text-base font-semibold rounded-lg border border-border-color hover:bg-secondary transition-all text-center">
+                        Learn About Us
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <Footer />
+</Layout>

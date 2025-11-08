@@ -1,0 +1,1064 @@
+---
+import Layout from '../layouts/Layout.astro';
+import Navbar from '../components/Navbar.astro';
+import Footer from '../components/Footer.astro';
+
+const pricingPlans = [
+    {
+        name: "Consultation",
+        price: "Contact Us",
+        description: "Perfect for businesses exploring AI opportunities",
+        features: [
+            "AI Readiness Assessment",
+            "Use Case Identification",
+            "Strategic Roadmap",
+            "ROI Analysis"
+        ],
+        popular: false,
+        cta: "Get Started",
+        ctaLink: "/contact"
+    },
+    {
+        name: "Development",
+        price: "Custom",
+        description: "For businesses ready to build AI solutions",
+        features: [
+            "Everything in Consultation",
+            "Custom ML Model Development",
+            "Data Pipeline Setup",
+            "Production Deployment"
+        ],
+        popular: true,
+        cta: "Contact Sales",
+        ctaLink: "/contact"
+    },
+    {
+        name: "Enterprise",
+        price: "Custom",
+        description: "Comprehensive AI transformation program",
+        features: [
+            "Everything in Development",
+            "Dedicated Team",
+            "Multiple AI Projects",
+            "24/7 Priority Support"
+        ],
+        popular: false,
+        cta: "Contact Sales",
+        ctaLink: "/contact"
+    }
+];
+
+const faqs = [
+    {
+        question: "How do I know if my business is ready for AI?",
+        answer: "AI readiness depends on three key factors: data availability, clear business problems that AI can solve, and organizational commitment. We offer free AI readiness assessments to help you evaluate if now is the right time."
+    },
+    {
+        question: "What's the typical timeline for an AI project?",
+        answer: "Timelines vary by project scope. A consultation phase typically takes 2-4 weeks. Proof-of-concept projects run 6-12 weeks. Full production deployments range from 3-9 months."
+    },
+    {
+        question: "How much does an AI project cost?",
+        answer: "Project costs vary based on scope and complexity. Consultations start in the $10K-$30K range. Development projects typically range from $50K-$250K. We provide detailed quotes after understanding your specific needs."
+    },
+    {
+        question: "Do I need technical expertise on my team?",
+        answer: "No, you don't need AI expertise in-house. We handle the technical implementation and provide training to your team. However, having a technical point of contact helps with integration."
+    },
+    {
+        question: "What types of AI solutions do you build?",
+        answer: "We build custom AI solutions including predictive analytics, NLP chatbots, computer vision systems, recommendation engines, fraud detection, demand forecasting, and document processing."
+    },
+    {
+        question: "Do you provide ongoing support?",
+        answer: "Yes, all our development plans include post-deployment support (3-12 months). This covers bug fixes, performance monitoring, minor updates, and technical assistance."
+    }
+];
+---
+
+<Layout title="MoonTheSky - AI Consulting & Digital Innovation Partner">
+    <Navbar />
+
+    <!-- Hero Section -->
+    <section class="relative pt-32 md:pt-40 lg:pt-48 pb-12 md:pb-20 px-4 md:px-8 overflow-hidden">
+        <!-- Background Gradient -->
+        <div class="absolute inset-0 hero-gradient"></div>
+
+        <div class="relative max-w-[1140px] mx-auto">
+            <!-- Badge -->
+            <div class="flex justify-center mb-6">
+                <div class="inline-flex items-center gap-x-2 px-4 py-2 rounded-full border border-border-color bg-secondary">
+                    <i class="fas fa-robot text-primary text-sm"></i>
+                    <span class="text-sm text-body">AI Consulting & Digital Innovation</span>
+                </div>
+            </div>
+
+            <!-- Main Heading -->
+            <div class="text-center mb-6">
+                <h1 class="text-4xl md:text-6xl lg:text-display-2xl font-bold mb-6 leading-tight heading-gradient">
+                    Transform Your Business<br>
+                    with AI Innovation.
+                </h1>
+                <p class="text-base md:text-lg lg:text-xl text-body max-w-3xl mx-auto leading-relaxed">
+                    Partner with experts who understand your vision. We help businesses adopt AI,<br class="hidden md:block">
+                    modernize operations, and achieve measurable growth through strategic consulting.
+                </p>
+            </div>
+
+            <!-- CTA Buttons -->
+            <div class="flex flex-col sm:flex-row items-center justify-center gap-4 mb-12">
+                <a href="/contact.html" class="w-full sm:w-auto px-8 py-3.5 bg-primary text-heading text-base font-semibold rounded-full btn-primary-shadow hover:bg-primary-hover hover:btn-primary-shadow-hover transition-all">
+                    Schedule Free Consultation
+                </a>
+                <a href="/case-studies.html" class="w-full sm:w-auto px-8 py-3.5 text-heading text-base font-semibold rounded-full btn-ghost-shadow hover:bg-secondary hover:btn-ghost-shadow-hover transition-all">
+                    View Case Studies
+                </a>
+            </div>
+
+            <!-- Preview Dashboard Mockup -->
+            <div class="mb-16 max-w-6xl mx-auto">
+                <div class="bg-card-bg rounded-2xl border border-border-color p-4 md:p-6 shadow-2xl">
+                    <!-- Dashboard Header -->
+                    <div class="flex items-center justify-between mb-4 pb-3 border-b border-border-color">
+                        <div class="flex items-center gap-3">
+                            <div class="w-8 h-8 bg-primary/20 rounded-lg flex items-center justify-center">
+                                <i class="fas fa-brain text-primary text-sm"></i>
+                            </div>
+                            <div>
+                                <h3 class="text-heading font-semibold text-sm">AI Project Dashboard</h3>
+                                <p class="text-body text-xs">Real-time Analytics & Insights</p>
+                            </div>
+                        </div>
+                        <div class="flex items-center gap-2">
+                            <button class="px-3 py-1.5 text-xs text-body bg-secondary rounded-lg hover:bg-secondary/80">
+                                <i class="fas fa-filter mr-1"></i> Filter
+                            </button>
+                            <button class="px-3 py-1.5 text-xs text-heading bg-primary/10 rounded-lg hover:bg-primary/20">
+                                <i class="fas fa-download mr-1"></i> Export
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Dashboard Content Grid -->
+                    <div class="grid grid-cols-1 md:grid-cols-3 gap-4 mb-4">
+                        <!-- Metric Card 1 -->
+                        <div class="bg-secondary rounded-xl p-4 border border-border-color">
+                            <div class="flex items-center justify-between mb-2">
+                                <span class="text-body text-xs">Model Accuracy</span>
+                                <div class="w-6 h-6 bg-primary/10 rounded flex items-center justify-center">
+                                    <i class="fas fa-chart-line text-primary text-xs"></i>
+                                </div>
+                            </div>
+                            <div class="text-heading text-2xl font-bold mb-1">94.7%</div>
+                            <div class="flex items-center gap-1 text-xs">
+                                <i class="fas fa-arrow-up text-green-500"></i>
+                                <span class="text-green-500">+2.3%</span>
+                                <span class="text-body">vs last month</span>
+                            </div>
+                        </div>
+
+                        <!-- Metric Card 2 -->
+                        <div class="bg-secondary rounded-xl p-4 border border-border-color">
+                            <div class="flex items-center justify-between mb-2">
+                                <span class="text-body text-xs">Processing Speed</span>
+                                <div class="w-6 h-6 bg-accent-orange/10 rounded flex items-center justify-center">
+                                    <i class="fas fa-bolt text-accent-orange text-xs"></i>
+                                </div>
+                            </div>
+                            <div class="text-heading text-2xl font-bold mb-1">1.2s</div>
+                            <div class="flex items-center gap-1 text-xs">
+                                <i class="fas fa-arrow-down text-green-500"></i>
+                                <span class="text-green-500">-0.3s</span>
+                                <span class="text-body">improved</span>
+                            </div>
+                        </div>
+
+                        <!-- Metric Card 3 -->
+                        <div class="bg-secondary rounded-xl p-4 border border-border-color">
+                            <div class="flex items-center justify-between mb-2">
+                                <span class="text-body text-xs">Active Projects</span>
+                                <div class="w-6 h-6 bg-primary/10 rounded flex items-center justify-center">
+                                    <i class="fas fa-project-diagram text-primary text-xs"></i>
+                                </div>
+                            </div>
+                            <div class="text-heading text-2xl font-bold mb-1">12</div>
+                            <div class="flex items-center gap-1 text-xs">
+                                <span class="text-body">3 in progress</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project Pipeline -->
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                        <!-- Recent Activity -->
+                        <div class="bg-secondary rounded-xl p-4 border border-border-color">
+                            <h4 class="text-heading font-semibold text-sm mb-3">Recent Activity</h4>
+                            <div class="space-y-2">
+                                <div class="flex items-start gap-2 p-2 rounded-lg hover:bg-card-bg/50">
+                                    <div class="w-1.5 h-1.5 bg-primary rounded-full mt-2"></div>
+                                    <div class="flex-1">
+                                        <p class="text-heading text-xs">Model training completed</p>
+                                        <p class="text-body text-xs">2 hours ago</p>
+                                    </div>
+                                </div>
+                                <div class="flex items-start gap-2 p-2 rounded-lg hover:bg-card-bg/50">
+                                    <div class="w-1.5 h-1.5 bg-accent-orange rounded-full mt-2"></div>
+                                    <div class="flex-1">
+                                        <p class="text-heading text-xs">New dataset uploaded</p>
+                                        <p class="text-body text-xs">5 hours ago</p>
+                                    </div>
+                                </div>
+                                <div class="flex items-start gap-2 p-2 rounded-lg hover:bg-card-bg/50">
+                                    <div class="w-1.5 h-1.5 bg-green-500 rounded-full mt-2"></div>
+                                    <div class="flex-1">
+                                        <p class="text-heading text-xs">Deployment successful</p>
+                                        <p class="text-body text-xs">1 day ago</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Task Progress -->
+                        <div class="bg-secondary rounded-xl p-4 border border-border-color">
+                            <h4 class="text-heading font-semibold text-sm mb-3">Task Progress</h4>
+                            <div class="space-y-3">
+                                <div>
+                                    <div class="flex items-center justify-between mb-1">
+                                        <span class="text-heading text-xs">Data Preprocessing</span>
+                                        <span class="text-body text-xs">100%</span>
+                                    </div>
+                                    <div class="w-full h-1.5 bg-card-bg rounded-full overflow-hidden">
+                                        <div class="h-full bg-primary rounded-full" style="width: 100%"></div>
+                                    </div>
+                                </div>
+                                <div>
+                                    <div class="flex items-center justify-between mb-1">
+                                        <span class="text-heading text-xs">Model Training</span>
+                                        <span class="text-body text-xs">75%</span>
+                                    </div>
+                                    <div class="w-full h-1.5 bg-card-bg rounded-full overflow-hidden">
+                                        <div class="h-full bg-accent-orange rounded-full" style="width: 75%"></div>
+                                    </div>
+                                </div>
+                                <div>
+                                    <div class="flex items-center justify-between mb-1">
+                                        <span class="text-heading text-xs">API Integration</span>
+                                        <span class="text-body text-xs">45%</span>
+                                    </div>
+                                    <div class="w-full h-1.5 bg-card-bg rounded-full overflow-hidden">
+                                        <div class="h-full bg-primary/60 rounded-full" style="width: 45%"></div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Stats -->
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-6 max-w-4xl mx-auto mb-16">
+                <div class="text-center">
+                    <div class="text-3xl md:text-4xl font-bold text-heading mb-2">50+</div>
+                    <div class="text-sm text-body">Projects Delivered</div>
+                </div>
+                <div class="text-center">
+                    <div class="text-3xl md:text-4xl font-bold text-heading mb-2">30+</div>
+                    <div class="text-sm text-body">Happy Clients</div>
+                </div>
+                <div class="text-center">
+                    <div class="text-3xl md:text-4xl font-bold text-heading mb-2">5+</div>
+                    <div class="text-sm text-body">Years Experience</div>
+                </div>
+                <div class="text-center">
+                    <div class="text-3xl md:text-4xl font-bold text-heading mb-2">24/7</div>
+                    <div class="text-sm text-body">Support</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Social Proof Section -->
+    <section class="py-16 px-4 md:px-8">
+        <div class="max-w-[1140px] mx-auto">
+            <p class="text-md mb-8 text-center" style="-webkit-background-clip: text; background-clip: text; background-image: linear-gradient(0deg, #8624ff, #e973bb); -webkit-text-fill-color: transparent;">Trusted by innovative companies across industries</p>
+            <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-8 items-center">
+                <!-- CepetSugih - Logo + Text Horizontal -->
+                <div class="flex items-center justify-center gap-x-2.5">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M12 4L16 8H14V12H16L12 16L8 12H10V8H8L12 4Z" fill="white" stroke="white" stroke-width="1.5" stroke-linejoin="round"/>
+                        <path d="M6 18H18" stroke="white" stroke-width="2" stroke-linecap="round"/>
+                    </svg>
+                    <span class="text-white text-xl font-bold tracking-tight">CepetSugih</span>
+                </div>
+
+                <!-- Minimoda - Logo MM + Text -->
+                <div class="flex items-center justify-center gap-x-2.5">
+                    <svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <rect width="32" height="32" rx="8" fill="white"/>
+                        <text x="16" y="22" font-family="Arial, sans-serif" font-size="16" font-weight="bold" fill="#09090f" text-anchor="middle">MM</text>
+                    </svg>
+                    <span class="text-white text-2xl font-bold" style="letter-spacing: -0.02em;">minimoda</span>
+                </div>
+
+                <!-- K3monspace - Text + Logo (Right) -->
+                <div class="flex items-center justify-center gap-x-2.5">
+                    <span class="text-white text-xl font-bold tracking-tight">K3monspace</span>
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M12 6L14 10L18 11L14 13L13 17L12 13L8 12L11 10L12 6Z" fill="white"/>
+                        <circle cx="18" cy="6" r="1.5" fill="white"/>
+                        <circle cx="6" cy="18" r="1" fill="white"/>
+                        <path d="M12 4C12 4 10 8 6 8M12 4C12 4 14 8 18 8" stroke="white" stroke-width="1" stroke-linecap="round"/>
+                    </svg>
+                </div>
+
+                <!-- BulanLangit - Logo + Text Horizontal -->
+                <div class="flex items-center justify-center gap-x-2.5">
+                    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M14 7C14 9.20914 12.2091 11 10 11C7.79086 11 6 9.20914 6 7C6 4.79086 7.79086 3 10 3C10.5 3 11 3.1 11.4 3.3C10.6 4.2 10.5 5.5 11.2 6.6C12 7.8 13.5 8.2 14.8 7.6C14.5 7.7 14.2 7.9 14 7Z" fill="white"/>
+                        <circle cx="16" cy="16" r="1" fill="white"/>
+                        <circle cx="12" cy="18" r="0.75" fill="white"/>
+                        <circle cx="19" cy="13" r="0.75" fill="white"/>
+                        <path d="M6 14C6 14 8 16 6 18M10 15C10 15 11 17 10 19" stroke="white" stroke-width="1" stroke-linecap="round"/>
+                    </svg>
+                    <span class="text-white text-lg font-semibold">BulanLangit</span>
+                </div>
+
+                <!-- Grafikku - Text Only Bold -->
+                <div class="flex items-center justify-center">
+                    <span class="text-white text-2xl font-extrabold uppercase" style="letter-spacing: 0.05em;">Grafikku</span>
+                </div>
+
+                <!-- AIKita - Logo + Text Horizontal -->
+                <div class="flex items-center justify-center gap-x-2.5">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <circle cx="12" cy="12" r="8" stroke="white" stroke-width="1.5"/>
+                        <circle cx="9" cy="10" r="1.5" fill="white"/>
+                        <circle cx="15" cy="10" r="1.5" fill="white"/>
+                        <path d="M9 15C9 15 10 16 12 16C14 16 15 15 15 15" stroke="white" stroke-width="1.5" stroke-linecap="round"/>
+                        <path d="M6 6L4 4M18 6L20 4M12 2V0" stroke="white" stroke-width="1.5" stroke-linecap="round"/>
+                    </svg>
+                    <span class="text-white text-xl font-bold">AIKita</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats/Metrics Section -->
+    <section class="py-20 px-4 md:px-8 bg-section-bg">
+        <div class="max-w-[1140px] mx-auto">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl lg:text-5xl font-bold mb-4 heading-gradient">
+                    Proven Track Record
+                </h2>
+                <p class="text-base md:text-lg text-body max-w-2xl mx-auto">
+                    Numbers that speak for themselves
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <!-- Stat Card 1 -->
+                <div class="bg-card-bg border border-border-color rounded-xl p-8 text-center card-hover">
+                    <div class="w-16 h-16 bg-primary/10 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <i class="fas fa-project-diagram text-primary text-2xl"></i>
+                    </div>
+                    <div class="text-4xl md:text-5xl font-bold mb-2" style="-webkit-background-clip: text; background-clip: text; background-image: linear-gradient(135deg, #7808ff, #b84dff); -webkit-text-fill-color: transparent;">15+</div>
+                    <div class="text-heading font-semibold mb-2">Projects Delivered</div>
+                    <div class="text-body text-sm">Successfully completed implementations</div>
+                </div>
+
+                <!-- Stat Card 2 -->
+                <div class="bg-card-bg border border-border-color rounded-xl p-8 text-center card-hover">
+                    <div class="w-16 h-16 bg-accent-orange/10 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <i class="fas fa-users text-accent-orange text-2xl"></i>
+                    </div>
+                    <div class="text-4xl md:text-5xl font-bold mb-2" style="-webkit-background-clip: text; background-clip: text; background-image: linear-gradient(135deg, #e4a853, #f5c976); -webkit-text-fill-color: transparent;">10+</div>
+                    <div class="text-heading font-semibold mb-2">Happy Clients</div>
+                    <div class="text-body text-sm">Across various industries</div>
+                </div>
+
+                <!-- Stat Card 3 -->
+                <div class="bg-card-bg border border-border-color rounded-xl p-8 text-center card-hover">
+                    <div class="w-16 h-16 bg-primary/10 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <i class="fas fa-chart-line text-primary text-2xl"></i>
+                    </div>
+                    <div class="text-4xl md:text-5xl font-bold mb-2" style="-webkit-background-clip: text; background-clip: text; background-image: linear-gradient(135deg, #7808ff, #b84dff); -webkit-text-fill-color: transparent;">100%</div>
+                    <div class="text-heading font-semibold mb-2">Client Satisfaction</div>
+                    <div class="text-body text-sm">Based on project completion rate</div>
+                </div>
+
+                <!-- Stat Card 4 -->
+                <div class="bg-card-bg border border-border-color rounded-xl p-8 text-center card-hover">
+                    <div class="w-16 h-16 bg-accent-orange/10 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <i class="fas fa-clock text-accent-orange text-2xl"></i>
+                    </div>
+                    <div class="text-4xl md:text-5xl font-bold mb-2" style="-webkit-background-clip: text; background-clip: text; background-image: linear-gradient(135deg, #e4a853, #f5c976); -webkit-text-fill-color: transparent;">2+</div>
+                    <div class="text-heading font-semibold mb-2">Years Experience</div>
+                    <div class="text-body text-sm">In AI & digital transformation</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Overview -->
+    <section class="py-20 px-4 md:px-8">
+        <div class="max-w-[1140px] mx-auto">
+            <div class="text-center mb-4">
+                <span class="text-accent-orange text-sm font-semibold uppercase tracking-wide">OUR SERVICES</span>
+            </div>
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl lg:text-5xl font-bold mb-4 heading-gradient">
+                    Comprehensive AI Solution
+                </h2>
+                <p class="text-base md:text-lg text-body max-w-2xl mx-auto">
+                    From strategy to implementation, we guide you through every step of your AI journey
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+                <!-- Service Card 1 -->
+                <a href="/services.html#consulting" class="bg-card-bg border border-border-color rounded-xl p-6 card-hover">
+                    <div class="w-12 h-12 bg-white/5 rounded-lg flex items-center justify-center mb-4">
+                        <i class="fas fa-lightbulb text-heading text-xl"></i>
+                    </div>
+                    <h3 class="text-heading font-semibold text-lg mb-2">AI Consulting</h3>
+                    <p class="text-body text-sm mb-3">Strategy, roadmap, and ROI analysis to maximize AI adoption</p>
+                    <div class="text-body text-sm font-medium">Learn more →</div>
+                </a>
+
+                <!-- Service Card 2 -->
+                <a href="/services.html#development" class="bg-card-bg border border-border-color rounded-xl p-6 card-hover">
+                    <div class="w-12 h-12 bg-white/5 rounded-lg flex items-center justify-center mb-4">
+                        <i class="fas fa-code text-heading text-xl"></i>
+                    </div>
+                    <h3 class="text-heading font-semibold text-lg mb-2">AI Development</h3>
+                    <p class="text-body text-sm mb-3">Custom ML models, NLP, computer vision, and predictive analytics</p>
+                    <div class="text-body text-sm font-medium">Learn more →</div>
+                </a>
+
+                <!-- Service Card 3 -->
+                <a href="/services.html#transformation" class="bg-card-bg border border-border-color rounded-xl p-6 card-hover">
+                    <div class="w-12 h-12 bg-white/5 rounded-lg flex items-center justify-center mb-4">
+                        <i class="fas fa-sync-alt text-heading text-xl"></i>
+                    </div>
+                    <h3 class="text-heading font-semibold text-lg mb-2">Digital Transformation</h3>
+                    <p class="text-body text-sm mb-3">Process automation, modernization, and cloud migration</p>
+                    <div class="text-body text-sm font-medium">Learn more →</div>
+                </a>
+
+                <!-- Service Card 4 -->
+                <a href="/services.html#training" class="bg-card-bg border border-border-color rounded-xl p-6 card-hover">
+                    <div class="w-12 h-12 bg-white/5 rounded-lg flex items-center justify-center mb-4">
+                        <i class="fas fa-chalkboard-teacher text-heading text-xl"></i>
+                    </div>
+                    <h3 class="text-heading font-semibold text-lg mb-2">Training & Workshop</h3>
+                    <p class="text-body text-sm mb-3">AI literacy, hands-on workshops, and developer training</p>
+                    <div class="text-body text-sm font-medium">Learn more →</div>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Process/Methodology Section -->
+    <section class="py-20 px-4 md:px-8 bg-section-bg">
+        <div class="max-w-[1140px] mx-auto">
+            <div class="text-center mb-4">
+                <span class="text-accent-orange text-sm font-semibold uppercase tracking-wide">OUR PROCESS</span>
+            </div>
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl lg:text-5xl font-bold mb-4 heading-gradient">
+                    How We Work With You
+                </h2>
+                <p class="text-base md:text-lg text-body max-w-2xl mx-auto">
+                    A proven methodology that delivers results at every stage
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+                <!-- Step 1 -->
+                <div class="bg-card-bg border border-border-color rounded-xl p-6 card-hover relative">
+                    <!-- Step Number Badge -->
+                    <div class="absolute -top-4 left-6 w-8 h-8 bg-primary rounded-full flex items-center justify-center text-white text-sm font-bold">
+                        1
+                    </div>
+
+                    <div class="w-12 h-12 bg-primary/10 rounded-lg flex items-center justify-center mb-4 mt-2">
+                        <i class="fas fa-search text-primary text-xl"></i>
+                    </div>
+                    <h3 class="text-heading font-semibold text-lg mb-2">Discovery & Analysis</h3>
+                    <p class="text-body text-sm mb-4">
+                        We deep-dive into your business needs, challenges, and goals. Understanding your current state and desired outcomes.
+                    </p>
+                    <ul class="space-y-2">
+                        <li class="flex items-start gap-x-2">
+                            <i class="fas fa-check text-primary text-xs mt-1"></i>
+                            <span class="text-body text-xs">Business assessment</span>
+                        </li>
+                        <li class="flex items-start gap-x-2">
+                            <i class="fas fa-check text-primary text-xs mt-1"></i>
+                            <span class="text-body text-xs">Technical audit</span>
+                        </li>
+                        <li class="flex items-start gap-x-2">
+                            <i class="fas fa-check text-primary text-xs mt-1"></i>
+                            <span class="text-body text-xs">Stakeholder interviews</span>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Step 2 -->
+                <div class="bg-card-bg border border-border-color rounded-xl p-6 card-hover relative">
+                    <!-- Step Number Badge -->
+                    <div class="absolute -top-4 left-6 w-8 h-8 bg-accent-orange rounded-full flex items-center justify-center text-white text-sm font-bold">
+                        2
+                    </div>
+
+                    <div class="w-12 h-12 bg-accent-orange/10 rounded-lg flex items-center justify-center mb-4 mt-2">
+                        <i class="fas fa-lightbulb text-accent-orange text-xl"></i>
+                    </div>
+                    <h3 class="text-heading font-semibold text-lg mb-2">Strategy Development</h3>
+                    <p class="text-body text-sm mb-4">
+                        Create a tailored AI roadmap with clear milestones, ROI projections, and implementation plans.
+                    </p>
+                    <ul class="space-y-2">
+                        <li class="flex items-start gap-x-2">
+                            <i class="fas fa-check text-accent-orange text-xs mt-1"></i>
+                            <span class="text-body text-xs">Strategic roadmap</span>
+                        </li>
+                        <li class="flex items-start gap-x-2">
+                            <i class="fas fa-check text-accent-orange text-xs mt-1"></i>
+                            <span class="text-body text-xs">Technology selection</span>
+                        </li>
+                        <li class="flex items-start gap-x-2">
+                            <i class="fas fa-check text-accent-orange text-xs mt-1"></i>
+                            <span class="text-body text-xs">ROI modeling</span>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Step 3 -->
+                <div class="bg-card-bg border border-border-color rounded-xl p-6 card-hover relative">
+                    <!-- Step Number Badge -->
+                    <div class="absolute -top-4 left-6 w-8 h-8 bg-primary rounded-full flex items-center justify-center text-white text-sm font-bold">
+                        3
+                    </div>
+
+                    <div class="w-12 h-12 bg-primary/10 rounded-lg flex items-center justify-center mb-4 mt-2">
+                        <i class="fas fa-code text-primary text-xl"></i>
+                    </div>
+                    <h3 class="text-heading font-semibold text-lg mb-2">Implementation</h3>
+                    <p class="text-body text-sm mb-4">
+                        Build and deploy AI solutions with agile methodology, ensuring quality at every iteration.
+                    </p>
+                    <ul class="space-y-2">
+                        <li class="flex items-start gap-x-2">
+                            <i class="fas fa-check text-primary text-xs mt-1"></i>
+                            <span class="text-body text-xs">Agile development</span>
+                        </li>
+                        <li class="flex items-start gap-x-2">
+                            <i class="fas fa-check text-primary text-xs mt-1"></i>
+                            <span class="text-body text-xs">Regular demos</span>
+                        </li>
+                        <li class="flex items-start gap-x-2">
+                            <i class="fas fa-check text-primary text-xs mt-1"></i>
+                            <span class="text-body text-xs">Quality assurance</span>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Step 4 -->
+                <div class="bg-card-bg border border-border-color rounded-xl p-6 card-hover relative">
+                    <!-- Step Number Badge -->
+                    <div class="absolute -top-4 left-6 w-8 h-8 bg-accent-orange rounded-full flex items-center justify-center text-white text-sm font-bold">
+                        4
+                    </div>
+
+                    <div class="w-12 h-12 bg-accent-orange/10 rounded-lg flex items-center justify-center mb-4 mt-2">
+                        <i class="fas fa-chart-line text-accent-orange text-xl"></i>
+                    </div>
+                    <h3 class="text-heading font-semibold text-lg mb-2">Optimization & Support</h3>
+                    <p class="text-body text-sm mb-4">
+                        Monitor performance, optimize models, and provide ongoing support to maximize value.
+                    </p>
+                    <ul class="space-y-2">
+                        <li class="flex items-start gap-x-2">
+                            <i class="fas fa-check text-accent-orange text-xs mt-1"></i>
+                            <span class="text-body text-xs">Performance monitoring</span>
+                        </li>
+                        <li class="flex items-start gap-x-2">
+                            <i class="fas fa-check text-accent-orange text-xs mt-1"></i>
+                            <span class="text-body text-xs">Model optimization</span>
+                        </li>
+                        <li class="flex items-start gap-x-2">
+                            <i class="fas fa-check text-accent-orange text-xs mt-1"></i>
+                            <span class="text-body text-xs">24/7 support</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Timeline Visualization -->
+            <div class="mt-12 relative">
+                <div class="flex items-center justify-center gap-4">
+                    <div class="flex-1 h-1 bg-gradient-to-r from-transparent via-primary to-primary rounded"></div>
+                    <div class="flex-1 h-1 bg-gradient-to-r from-primary via-accent-orange to-accent-orange rounded"></div>
+                    <div class="flex-1 h-1 bg-gradient-to-r from-accent-orange via-primary to-primary rounded"></div>
+                    <div class="flex-1 h-1 bg-gradient-to-r from-primary to-transparent rounded"></div>
+                </div>
+                <div class="grid grid-cols-4 gap-4 mt-4 text-center">
+                    <div class="text-body text-xs">2-4 weeks</div>
+                    <div class="text-body text-xs">1-2 weeks</div>
+                    <div class="text-body text-xs">4-12 weeks</div>
+                    <div class="text-body text-xs">Ongoing</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Feature Showcase: AI Consulting -->
+    <section class="py-20 px-4 md:px-8 bg-section-bg">
+        <div class="max-w-[1140px] mx-auto">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+                <div>
+                    <span class="text-accent-orange text-sm font-semibold uppercase tracking-wide">AI CONSULTING</span>
+                    <h2 class="text-3xl md:text-4xl font-bold mb-6 mt-4 heading-gradient">
+                        Strategic AI Roadmap<br>
+                        Built for Your Business
+                    </h2>
+                    <p class="text-body text-lg mb-6 leading-relaxed">
+                        We don't just implement AI—we help you understand where it can create the most value. Our consulting services ensure you're making informed decisions backed by data.
+                    </p>
+                    <ul class="space-y-3 mb-8">
+                        <li class="flex items-start gap-x-3">
+                            <svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" role="img" class="text-body flex-shrink-0 mt-1" width="20px" height="20px" viewBox="0 0 24 24">
+                                <path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M9 12.75L11.25 15L15 9.75M21 12a9 9 0 1 1-18 0a9 9 0 0 1 18 0"></path>
+                            </svg>
+                            <span class="text-body">AI Readiness Assessment & Gap Analysis</span>
+                        </li>
+                        <li class="flex items-start gap-x-3">
+                            <svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" role="img" class="text-body flex-shrink-0 mt-1" width="20px" height="20px" viewBox="0 0 24 24">
+                                <path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M9 12.75L11.25 15L15 9.75M21 12a9 9 0 1 1-18 0a9 9 0 0 1 18 0"></path>
+                            </svg>
+                            <span class="text-body">Use Case Identification & Prioritization</span>
+                        </li>
+                        <li class="flex items-start gap-x-3">
+                            <svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" role="img" class="text-body flex-shrink-0 mt-1" width="20px" height="20px" viewBox="0 0 24 24">
+                                <path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M9 12.75L11.25 15L15 9.75M21 12a9 9 0 1 1-18 0a9 9 0 0 1 18 0"></path>
+                            </svg>
+                            <span class="text-body">ROI Modeling & Business Case Development</span>
+                        </li>
+                        <li class="flex items-start gap-x-3">
+                            <svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" role="img" class="text-body flex-shrink-0 mt-1" width="20px" height="20px" viewBox="0 0 24 24">
+                                <path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M9 12.75L11.25 15L15 9.75M21 12a9 9 0 1 1-18 0a9 9 0 0 1 18 0"></path>
+                            </svg>
+                            <span class="text-body">Technology Stack Recommendations</span>
+                        </li>
+                    </ul>
+                    <a href="/services.html#consulting" class="inline-flex items-center justify-center gap-x-2 px-6 py-3 text-base font-medium bg-btn-secondary-bg text-heading hover:text-heading hover:bg-btn-secondary-hover rounded-full transition-all btn-secondary-shadow">
+                        <span>Explore AI Consulting</span>
+                        <svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" role="img" width="20px" height="20px" viewBox="0 0 24 24">
+                            <path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="m12.75 15l3-3m0 0l-3-3m3 3h-7.5M21 12a9 9 0 1 1-18 0a9 9 0 0 1 18 0"></path>
+                        </svg>
+                    </a>
+                </div>
+                <div class="relative">
+                    <div class="bg-card-bg rounded-xl border border-border-color p-6 aspect-video overflow-hidden relative">
+                        <!-- Mock Timeline Header -->
+                        <div class="flex items-center justify-between mb-4 pb-3 border-b border-border-color">
+                            <div class="flex items-center gap-2">
+                                <i class="fas fa-tasks text-primary text-sm"></i>
+                                <span class="text-heading font-semibold text-sm">AI Strategy Roadmap</span>
+                            </div>
+                            <div class="flex gap-2">
+                                <button class="text-body text-xs px-2 py-1 rounded hover:bg-secondary">Timeline</button>
+                            </div>
+                        </div>
+
+                        <!-- Mock Timeline Content -->
+                        <div class="space-y-3">
+                            <!-- Timeline Item 1 -->
+                            <div class="flex items-start gap-3">
+                                <div class="w-1 h-12 bg-primary/40 rounded-full flex-shrink-0"></div>
+                                <div class="flex-1 bg-primary/5 rounded-lg p-3 border border-primary/20">
+                                    <div class="flex items-center gap-2 mb-1">
+                                        <div class="w-6 h-6 rounded-full bg-primary/20 flex items-center justify-center">
+                                            <i class="fas fa-chart-line text-primary text-xs"></i>
+                                        </div>
+                                        <span class="text-heading text-xs font-medium">Assessment Phase</span>
+                                    </div>
+                                    <p class="text-body text-xs ml-8">Due: Week 1-2</p>
+                                </div>
+                            </div>
+
+                            <!-- Timeline Item 2 -->
+                            <div class="flex items-start gap-3">
+                                <div class="w-1 h-12 bg-accent-orange/40 rounded-full flex-shrink-0"></div>
+                                <div class="flex-1 bg-accent-orange/5 rounded-lg p-3 border border-accent-orange/20">
+                                    <div class="flex items-center gap-2 mb-1">
+                                        <div class="w-6 h-6 rounded-full bg-accent-orange/20 flex items-center justify-center">
+                                            <i class="fas fa-lightbulb text-accent-orange text-xs"></i>
+                                        </div>
+                                        <span class="text-heading text-xs font-medium">Strategy Development</span>
+                                    </div>
+                                    <p class="text-body text-xs ml-8">Due: Week 3-4</p>
+                                </div>
+                            </div>
+
+                            <!-- Timeline Item 3 -->
+                            <div class="flex items-start gap-3 opacity-50">
+                                <div class="w-1 h-12 bg-body/40 rounded-full flex-shrink-0"></div>
+                                <div class="flex-1 bg-secondary rounded-lg p-3 border border-border-color">
+                                    <div class="flex items-center gap-2 mb-1">
+                                        <div class="w-6 h-6 rounded-full bg-secondary flex items-center justify-center">
+                                            <i class="fas fa-rocket text-body text-xs"></i>
+                                        </div>
+                                        <span class="text-body text-xs font-medium">Implementation</span>
+                                    </div>
+                                    <p class="text-body text-xs ml-8">Due: Week 5-8</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Feature Showcase: Development -->
+    <section class="py-20 px-4 md:px-8">
+        <div class="max-w-[1140px] mx-auto">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+                <div class="order-2 lg:order-1 relative">
+                    <div class="bg-card-bg rounded-xl border border-border-color p-6 aspect-video overflow-hidden relative">
+                        <!-- Mock Project Board Header -->
+                        <div class="flex items-center justify-between mb-4 pb-3 border-b border-border-color">
+                            <div class="flex items-center gap-2">
+                                <i class="fas fa-layer-group text-accent-orange text-sm"></i>
+                                <span class="text-heading font-semibold text-sm">AI Development Pipeline</span>
+                            </div>
+                            <div class="flex gap-2">
+                                <button class="text-body text-xs px-2 py-1 rounded hover:bg-secondary">Board</button>
+                            </div>
+                        </div>
+
+                        <!-- Mock Kanban Columns -->
+                        <div class="grid grid-cols-3 gap-3">
+                            <!-- Column 1: Planning -->
+                            <div class="bg-secondary rounded-lg p-3">
+                                <div class="flex items-center justify-between mb-2">
+                                    <span class="text-heading text-xs font-medium">Planning</span>
+                                    <span class="text-body text-xs bg-body/10 px-1.5 py-0.5 rounded">2</span>
+                                </div>
+                                <div class="space-y-2">
+                                    <div class="bg-card-bg rounded p-2 border border-border-color">
+                                        <div class="flex items-center gap-1 mb-1">
+                                            <div class="w-1 h-4 bg-primary rounded"></div>
+                                            <span class="text-heading text-xs">Model Design</span>
+                                        </div>
+                                        <div class="flex items-center gap-1">
+                                            <div class="w-4 h-4 rounded-full bg-primary/20"></div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Column 2: In Progress -->
+                            <div class="bg-secondary rounded-lg p-3">
+                                <div class="flex items-center justify-between mb-2">
+                                    <span class="text-heading text-xs font-medium">Development</span>
+                                    <span class="text-body text-xs bg-body/10 px-1.5 py-0.5 rounded">1</span>
+                                </div>
+                                <div class="space-y-2">
+                                    <div class="bg-card-bg rounded p-2 border border-accent-orange/30">
+                                        <div class="flex items-center gap-1 mb-1">
+                                            <div class="w-1 h-4 bg-accent-orange rounded"></div>
+                                            <span class="text-heading text-xs">Training</span>
+                                        </div>
+                                        <div class="flex items-center gap-1">
+                                            <div class="w-4 h-4 rounded-full bg-accent-orange/20"></div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Column 3: Done -->
+                            <div class="bg-secondary rounded-lg p-3">
+                                <div class="flex items-center justify-between mb-2">
+                                    <span class="text-heading text-xs font-medium">Deployed</span>
+                                    <span class="text-body text-xs bg-body/10 px-1.5 py-0.5 rounded">3</span>
+                                </div>
+                                <div class="space-y-2">
+                                    <div class="bg-card-bg rounded p-2 border border-border-color opacity-60">
+                                        <div class="flex items-center gap-1 mb-1">
+                                            <div class="w-1 h-4 bg-body/50 rounded"></div>
+                                            <span class="text-body text-xs">Testing</span>
+                                        </div>
+                                        <div class="flex items-center gap-1">
+                                            <div class="w-4 h-4 rounded-full bg-body/10"></div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="order-1 lg:order-2">
+                    <span class="text-accent-orange text-sm font-semibold uppercase tracking-wide">AI DEVELOPMENT</span>
+                    <h2 class="text-3xl md:text-4xl font-bold mb-6 mt-4 heading-gradient">
+                        Custom AI Solutions<br>
+                        Tailored to Your Needs
+                    </h2>
+                    <p class="text-body text-lg mb-6 leading-relaxed">
+                        From proof-of-concept to production-ready systems, we build AI solutions that solve real business problems and deliver measurable results.
+                    </p>
+                    <ul class="space-y-3 mb-8">
+                        <li class="flex items-start gap-x-3">
+                            <svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" role="img" class="text-body flex-shrink-0 mt-1" width="20px" height="20px" viewBox="0 0 24 24">
+                                <path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M9 12.75L11.25 15L15 9.75M21 12a9 9 0 1 1-18 0a9 9 0 0 1 18 0"></path>
+                            </svg>
+                            <span class="text-body">Machine Learning Model Development</span>
+                        </li>
+                        <li class="flex items-start gap-x-3">
+                            <svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" role="img" class="text-body flex-shrink-0 mt-1" width="20px" height="20px" viewBox="0 0 24 24">
+                                <path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M9 12.75L11.25 15L15 9.75M21 12a9 9 0 1 1-18 0a9 9 0 0 1 18 0"></path>
+                            </svg>
+                            <span class="text-body">Natural Language Processing (NLP)</span>
+                        </li>
+                        <li class="flex items-start gap-x-3">
+                            <svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" role="img" class="text-body flex-shrink-0 mt-1" width="20px" height="20px" viewBox="0 0 24 24">
+                                <path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M9 12.75L11.25 15L15 9.75M21 12a9 9 0 1 1-18 0a9 9 0 0 1 18 0"></path>
+                            </svg>
+                            <span class="text-body">Computer Vision & Image Recognition</span>
+                        </li>
+                        <li class="flex items-start gap-x-3">
+                            <svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" role="img" class="text-body flex-shrink-0 mt-1" width="20px" height="20px" viewBox="0 0 24 24">
+                                <path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M9 12.75L11.25 15L15 9.75M21 12a9 9 0 1 1-18 0a9 9 0 0 1 18 0"></path>
+                            </svg>
+                            <span class="text-body">Predictive Analytics & Forecasting</span>
+                        </li>
+                    </ul>
+                    <a href="/services.html#development" class="inline-flex items-center justify-center gap-x-2 px-6 py-3 text-base font-medium bg-btn-secondary-bg text-heading hover:text-heading hover:bg-btn-secondary-hover rounded-full transition-all btn-secondary-shadow">
+                        <span>Explore AI Development</span>
+                        <svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" role="img" width="20px" height="20px" viewBox="0 0 24 24">
+                            <path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="m12.75 15l3-3m0 0l-3-3m3 3h-7.5M21 12a9 9 0 1 1-18 0a9 9 0 0 1 18 0"></path>
+                        </svg>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="py-20 px-4 md:px-8 bg-section-bg">
+        <div class="max-w-[1140px] mx-auto">
+            <div class="text-center mb-4">
+                <span class="text-sm font-semibold uppercase tracking-wide" style="-webkit-background-clip: text; background-clip: text; background-image: linear-gradient(0deg, #8624ff, #e973bb); -webkit-text-fill-color: transparent;">OUR CUSTOMERS</span>
+            </div>
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl lg:text-5xl font-bold mb-4 text-heading">
+                    What people are saying
+                </h2>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                <!-- Testimonial Card -->
+                <div class="bg-card-bg border border-border-color rounded-xl p-6">
+                    <p class="text-body text-base mb-6 leading-relaxed">
+                        MoonTheSky transformed our customer service with AI chatbots. Response time decreased by 70% while satisfaction increased by 40%.
+                    </p>
+                    <div class="flex items-center gap-x-3">
+                        <img src="https://ui-avatars.com/api/?name=Sarah+Williams&background=7808ff&color=fff" class="w-12 h-12 rounded-full" alt="Sarah Williams">
+                        <div>
+                            <p class="text-heading text-sm font-semibold">Sarah Williams</p>
+                            <p class="text-body text-sm">CTO, FinTech Solutions</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Testimonial Card -->
+                <div class="bg-card-bg border border-border-color rounded-xl p-6">
+                    <p class="text-body text-base mb-6 leading-relaxed">
+                        The AI consulting helped us identify $2M in cost savings. Their strategic approach made all the difference.
+                    </p>
+                    <div class="flex items-center gap-x-3">
+                        <img src="https://ui-avatars.com/api/?name=Michael+Chen&background=f59e0b&color=fff" class="w-12 h-12 rounded-full" alt="Michael Chen">
+                        <div>
+                            <p class="text-heading text-sm font-semibold">Michael Chen</p>
+                            <p class="text-body text-sm">VP Operations, RetailMax</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Testimonial Card -->
+                <div class="bg-card-bg border border-border-color rounded-xl p-6">
+                    <p class="text-body text-base mb-6 leading-relaxed">
+                        From POC to production in 3 months. Their expertise in ML and cloud infrastructure was invaluable.
+                    </p>
+                    <div class="flex items-center gap-x-3">
+                        <img src="https://ui-avatars.com/api/?name=Emma+Davis&background=ec4899&color=fff" class="w-12 h-12 rounded-full" alt="Emma Davis">
+                        <div>
+                            <p class="text-heading text-sm font-semibold">Emma Davis</p>
+                            <p class="text-body text-sm">Head of AI, HealthAI Corp</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing Section -->
+    <section class="py-20 px-4 md:px-8">
+        <div class="max-w-[1140px] mx-auto">
+            <div class="text-center mb-4">
+                <span class="text-accent-orange text-sm font-semibold uppercase tracking-wide">Pricing</span>
+            </div>
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl lg:text-5xl font-bold mb-4 heading-gradient">
+                    Flexible Pricing for Every Business
+                </h2>
+                <p class="text-base md:text-lg text-body max-w-2xl mx-auto">
+                    Choose the right plan for your AI journey
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 mb-12">
+                {pricingPlans.map(plan => (
+                    <div class={`relative bg-card-bg border rounded-xl p-8 card-hover ${plan.popular ? 'border-primary' : 'border-border-color'}`}>
+                        {plan.popular && (
+                            <div class="absolute -top-4 left-1/2 -translate-x-1/2">
+                                <span class="px-4 py-1 bg-primary text-heading text-xs font-semibold rounded-full">
+                                    Most Popular
+                                </span>
+                            </div>
+                        )}
+
+                        <div class="text-center mb-8">
+                            <h3 class="text-heading font-semibold text-2xl mb-2">{plan.name}</h3>
+                            <p class="text-body text-sm mb-4">{plan.description}</p>
+                            <div class="text-4xl font-bold mb-2 gradient-text">{plan.price}</div>
+                        </div>
+
+                        <ul class="space-y-3 mb-8">
+                            {plan.features.map(feature => (
+                                <li class="flex items-start gap-3">
+                                    <i class="fas fa-check-circle text-primary text-lg mt-0.5"></i>
+                                    <span class="text-body">{feature}</span>
+                                </li>
+                            ))}
+                        </ul>
+
+                        <a
+                            href={plan.ctaLink}
+                            class={`w-full inline-flex items-center justify-center px-6 py-3 font-semibold rounded-lg transition-all ${
+                                plan.popular
+                                    ? 'bg-primary text-heading btn-primary-shadow hover:bg-primary-hover hover:btn-primary-shadow-hover'
+                                    : 'bg-secondary text-heading hover:bg-card-bg border border-border-color'
+                            }`}
+                        >
+                            {plan.cta}
+                        </a>
+                    </div>
+                ))}
+            </div>
+
+            <div class="text-center">
+                <a href="/pricing" class="inline-flex items-center gap-2 text-primary hover:text-primary-hover font-semibold">
+                    View Full Pricing Details
+                    <i class="fas fa-arrow-right text-sm"></i>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="py-20 px-4 md:px-8 bg-section-bg">
+        <div class="max-w-[1140px] mx-auto">
+            <div class="text-center mb-4">
+                <span class="text-accent-orange text-sm font-semibold uppercase tracking-wide">FAQ</span>
+            </div>
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl lg:text-5xl font-bold mb-4 heading-gradient">
+                    Frequently Asked Questions
+                </h2>
+                <p class="text-base md:text-lg text-body max-w-2xl mx-auto">
+                    Everything you need to know about working with us
+                </p>
+            </div>
+
+            <div class="max-w-3xl mx-auto space-y-4">
+                {faqs.map((faq) => (
+                    <div class="bg-card-bg border border-border-color rounded-xl overflow-hidden">
+                        <button class="faq-question w-full px-6 py-5 text-left flex items-center justify-between hover:bg-secondary transition-colors">
+                            <h3 class="text-heading font-semibold text-base md:text-lg pr-8">{faq.question}</h3>
+                            <i class="fas fa-chevron-down text-primary transition-transform faq-icon"></i>
+                        </button>
+                        <div class="faq-answer max-h-0 overflow-hidden transition-all duration-300">
+                            <div class="px-6 pb-5">
+                                <p class="text-body text-sm md:text-base leading-relaxed">{faq.answer}</p>
+                            </div>
+                        </div>
+                    </div>
+                ))}
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="py-20 px-4 md:px-8">
+        <div class="max-w-[1140px] mx-auto">
+            <div class="bg-card-bg border border-border-color rounded-2xl p-12 md:p-16 text-center">
+                <h2 class="text-3xl md:text-4xl lg:text-5xl font-bold heading-gradient mb-6">
+                    Ready to Transform with AI?
+                </h2>
+                <p class="text-body text-base md:text-lg mb-8 max-w-3xl mx-auto">
+                    Schedule a free consultation to discuss your AI strategy and discover how we can help you achieve your business goals
+                </p>
+                <div class="flex flex-col sm:flex-row items-center justify-center gap-4">
+                    <a href="/contact.html" class="w-full sm:w-auto px-8 py-3.5 bg-primary text-heading text-base font-semibold rounded-lg btn-primary-shadow hover:bg-primary-hover hover:btn-primary-shadow-hover transition-all text-center">
+                        Schedule Free Consultation
+                    </a>
+                    <a href="/services.html" class="w-full sm:w-auto px-8 py-3.5 text-heading text-base font-semibold rounded-lg border border-border-color hover:bg-secondary transition-all text-center">
+                        Explore Our Services
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <Footer />
+</Layout>
+
+<script>
+    // FAQ Accordion functionality
+    const faqQuestions = document.querySelectorAll('.faq-question');
+
+    faqQuestions.forEach(question => {
+        question.addEventListener('click', () => {
+            const answer = question.nextElementSibling as HTMLElement;
+            const icon = question.querySelector('.faq-icon');
+            const isOpen = answer.style.maxHeight && answer.style.maxHeight !== '0px';
+
+            // Close all other answers
+            document.querySelectorAll('.faq-answer').forEach(ans => {
+                (ans as HTMLElement).style.maxHeight = '0px';
+            });
+            document.querySelectorAll('.faq-icon').forEach(ico => {
+                ico.classList.remove('rotate-180');
+            });
+
+            // Toggle current answer
+            if (!isOpen) {
+                answer.style.maxHeight = answer.scrollHeight + 'px';
+                icon?.classList.add('rotate-180');
+            }
+        });
+    });
+</script>
+
+<style>
+    .faq-icon {
+        transition: transform 0.3s ease;
+    }
+
+    .rotate-180 {
+        transform: rotate(180deg);
+    }
+</style>

@@ -1,0 +1,263 @@
+---
+import Layout from '../layouts/Layout.astro';
+import Navbar from '../components/Navbar.astro';
+import Footer from '../components/Footer.astro';
+
+const pricingPlans = [
+    {
+        name: "Consultation",
+        price: "Contact Us",
+        description: "Perfect for businesses exploring AI opportunities",
+        features: [
+            "AI Readiness Assessment",
+            "Use Case Identification",
+            "Strategic Roadmap",
+            "ROI Analysis",
+            "Technology Recommendations",
+            "1 Month Support"
+        ],
+        popular: false,
+        cta: "Get Started",
+        ctaLink: "/contact"
+    },
+    {
+        name: "Development",
+        price: "Custom",
+        description: "For businesses ready to build AI solutions",
+        features: [
+            "Everything in Consultation",
+            "Custom ML Model Development",
+            "Data Pipeline Setup",
+            "Model Training & Testing",
+            "Production Deployment",
+            "3 Months Support & Maintenance"
+        ],
+        popular: true,
+        cta: "Contact Sales",
+        ctaLink: "/contact"
+    },
+    {
+        name: "Enterprise",
+        price: "Custom",
+        description: "Comprehensive AI transformation program",
+        features: [
+            "Everything in Development",
+            "Dedicated Team",
+            "Multiple AI Projects",
+            "Advanced Analytics",
+            "24/7 Priority Support",
+            "Ongoing Training & Updates"
+        ],
+        popular: false,
+        cta: "Contact Sales",
+        ctaLink: "/contact"
+    }
+];
+
+const addOns = [
+    {
+        name: "AI Training Workshop",
+        description: "Hands-on training for your team",
+        price: "Starting at $5,000"
+    },
+    {
+        name: "Data Engineering",
+        description: "Data pipeline and infrastructure setup",
+        price: "Starting at $10,000"
+    },
+    {
+        name: "Extended Support",
+        description: "Additional support hours beyond standard plan",
+        price: "$200/hour"
+    },
+    {
+        name: "Model Optimization",
+        description: "Performance tuning and improvements",
+        price: "Starting at $8,000"
+    }
+];
+---
+
+<Layout title="Pricing - MoonTheSky" description="Flexible pricing for AI consulting and development services">
+    <Navbar />
+
+    <!-- Hero Section -->
+    <section class="relative pt-32 md:pt-40 lg:pt-48 pb-12 md:pb-20 px-4 md:px-8 overflow-hidden">
+        <div class="absolute inset-0 hero-gradient"></div>
+
+        <div class="relative max-w-[1140px] mx-auto">
+            <div class="text-center mb-12">
+                <div class="inline-flex items-center gap-x-2 px-4 py-2 rounded-full border border-border-color bg-secondary mb-6">
+                    <i class="fas fa-tag text-primary text-sm"></i>
+                    <span class="text-sm text-body">Pricing</span>
+                </div>
+
+                <h1 class="text-4xl md:text-6xl lg:text-display-2xl font-bold mb-6 leading-tight heading-gradient">
+                    Flexible Pricing for<br>
+                    Every Business
+                </h1>
+                <p class="text-base md:text-lg lg:text-xl text-body max-w-3xl mx-auto leading-relaxed">
+                    Choose the right plan for your AI journey. All plans include strategic guidance,<br class="hidden md:block">
+                    technical expertise, and ongoing support to ensure your success.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing Cards -->
+    <section class="py-20 px-4 md:px-8">
+        <div class="max-w-[1140px] mx-auto">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                {pricingPlans.map(plan => (
+                    <div class={`relative bg-card-bg border rounded-xl p-8 card-hover ${plan.popular ? 'border-primary' : 'border-border-color'}`}>
+                        {plan.popular && (
+                            <div class="absolute -top-4 left-1/2 -translate-x-1/2">
+                                <span class="px-4 py-1 bg-primary text-heading text-xs font-semibold rounded-full">
+                                    Most Popular
+                                </span>
+                            </div>
+                        )}
+
+                        <div class="text-center mb-8">
+                            <h3 class="text-heading font-semibold text-2xl mb-2">{plan.name}</h3>
+                            <p class="text-body text-sm mb-4">{plan.description}</p>
+                            <div class="text-4xl font-bold mb-2 gradient-text">{plan.price}</div>
+                            {plan.price !== "Contact Us" && (
+                                <p class="text-body text-sm">per project</p>
+                            )}
+                        </div>
+
+                        <ul class="space-y-3 mb-8">
+                            {plan.features.map(feature => (
+                                <li class="flex items-start gap-3">
+                                    <i class="fas fa-check-circle text-primary text-lg mt-0.5"></i>
+                                    <span class="text-body">{feature}</span>
+                                </li>
+                            ))}
+                        </ul>
+
+                        <a
+                            href={plan.ctaLink}
+                            class={`w-full inline-flex items-center justify-center px-6 py-3 font-semibold rounded-lg transition-all ${
+                                plan.popular
+                                    ? 'bg-primary text-heading btn-primary-shadow hover:bg-primary-hover hover:btn-primary-shadow-hover'
+                                    : 'bg-secondary text-heading hover:bg-card-bg border border-border-color'
+                            }`}
+                        >
+                            {plan.cta}
+                        </a>
+                    </div>
+                ))}
+            </div>
+        </div>
+    </section>
+
+    <!-- Add-ons Section -->
+    <section class="py-20 px-4 md:px-8 bg-section-bg">
+        <div class="max-w-[1140px] mx-auto">
+            <div class="text-center mb-12">
+                <span class="text-accent-orange text-sm font-semibold uppercase tracking-wide">Add-ons</span>
+                <h2 class="text-3xl md:text-4xl font-bold mb-4 mt-4 heading-gradient">
+                    Enhance Your Plan
+                </h2>
+                <p class="text-body max-w-2xl mx-auto">
+                    Additional services to complement your AI implementation
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                {addOns.map(addon => (
+                    <div class="bg-card-bg border border-border-color rounded-xl p-6 card-hover">
+                        <div class="flex items-start justify-between mb-3">
+                            <h3 class="text-heading font-semibold text-lg">{addon.name}</h3>
+                            <span class="text-primary font-semibold text-sm whitespace-nowrap ml-4">{addon.price}</span>
+                        </div>
+                        <p class="text-body text-sm">{addon.description}</p>
+                    </div>
+                ))}
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="py-20 px-4 md:px-8">
+        <div class="max-w-[840px] mx-auto">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl md:text-4xl font-bold mb-4 heading-gradient">
+                    Pricing FAQ
+                </h2>
+                <p class="text-body">
+                    Common questions about our pricing and payment
+                </p>
+            </div>
+
+            <div class="space-y-4">
+                <div class="bg-card-bg border border-border-color rounded-xl p-6">
+                    <h3 class="text-heading font-semibold text-lg mb-3">Why don't you list exact prices?</h3>
+                    <p class="text-body text-sm">
+                        Every AI project is unique with different scopes, complexities, and requirements. We provide custom quotes after understanding your specific needs during a free consultation. This ensures you only pay for what you need and get the best value.
+                    </p>
+                </div>
+
+                <div class="bg-card-bg border border-border-color rounded-xl p-6">
+                    <h3 class="text-heading font-semibold text-lg mb-3">What payment terms do you offer?</h3>
+                    <p class="text-body text-sm">
+                        We offer flexible payment terms including milestone-based payments for larger projects. Typically, we require a 30% upfront deposit, with the remainder split across project milestones. Monthly retainer options are available for ongoing support.
+                    </p>
+                </div>
+
+                <div class="bg-card-bg border border-border-color rounded-xl p-6">
+                    <h3 class="text-heading font-semibold text-lg mb-3">Do you offer refunds?</h3>
+                    <p class="text-body text-sm">
+                        We stand behind our work with a satisfaction guarantee. If you're not satisfied with the initial consultation or assessment phase, we offer a full refund within the first week. For development projects, refund terms are discussed and agreed upon in the project contract.
+                    </p>
+                </div>
+
+                <div class="bg-card-bg border border-border-color rounded-xl p-6">
+                    <h3 class="text-heading font-semibold text-lg mb-3">What's included in support?</h3>
+                    <p class="text-body text-sm">
+                        Support includes bug fixes, performance monitoring, technical assistance, and minor updates. The duration varies by plan (1-12 months). Extended support and major feature additions can be purchased separately.
+                    </p>
+                </div>
+
+                <div class="bg-card-bg border border-border-color rounded-xl p-6">
+                    <h3 class="text-heading font-semibold text-lg mb-3">Can I start small and scale up?</h3>
+                    <p class="text-body text-sm">
+                        Absolutely! We recommend starting with a Consultation to validate your AI strategy, then moving to Development for implementation. Many clients start with a pilot project before expanding to Enterprise-level engagements.
+                    </p>
+                </div>
+
+                <div class="bg-card-bg border border-border-color rounded-xl p-6">
+                    <h3 class="text-heading font-semibold text-lg mb-3">Do you offer discounts for startups or nonprofits?</h3>
+                    <p class="text-body text-sm">
+                        Yes! We offer special pricing for early-stage startups and nonprofit organizations. Contact us to discuss your situation and see if you qualify for our startup or nonprofit program.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="py-20 px-4 md:px-8 bg-section-bg">
+        <div class="max-w-[1140px] mx-auto">
+            <div class="bg-card-bg border border-border-color rounded-2xl p-12 md:p-16 text-center">
+                <h2 class="text-3xl md:text-4xl lg:text-5xl font-bold heading-gradient mb-6">
+                    Ready to Get Started?
+                </h2>
+                <p class="text-body text-base md:text-lg mb-8 max-w-3xl mx-auto">
+                    Schedule a free consultation to discuss your project and get a custom quote tailored to your needs.
+                </p>
+                <div class="flex flex-col sm:flex-row items-center justify-center gap-4">
+                    <a href="/contact" class="w-full sm:w-auto px-8 py-3.5 bg-primary text-heading text-base font-semibold rounded-lg btn-primary-shadow hover:bg-primary-hover hover:btn-primary-shadow-hover transition-all text-center">
+                        Schedule Free Consultation
+                    </a>
+                    <a href="/services" class="w-full sm:w-auto px-8 py-3.5 text-heading text-base font-semibold rounded-lg border border-border-color hover:bg-secondary transition-all text-center">
+                        View Services
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <Footer />
+</Layout>

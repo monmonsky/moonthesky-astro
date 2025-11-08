@@ -1,0 +1,75 @@
+@import "tailwindcss";
+
+@theme {
+  --color-base: #09090f;
+  --color-nav: rgba(20, 20, 30, 0.6);
+  --color-primary: #7808ff;
+  --color-primary-hover: #6507dd;
+  --color-accent-orange: #e4a853;
+  --color-section-bg: rgba(15, 15, 23, 0.6);
+  --color-card-bg: rgba(15, 15, 23, 0.8);
+  --color-heading: #ffffff;
+  --color-body: #a0a0ab;
+  --color-border-color: rgba(255, 255, 255, 0.06);
+  --color-secondary: rgba(255, 255, 255, 0.05);
+  --color-btn-secondary-bg: #1b1b21;
+  --color-btn-secondary-hover: #25252b;
+  --color-link-gray: #9ca3af;
+  --color-link-gray-hover: #d1d5db;
+}
+
+body {
+  background-color: var(--color-base);
+  color: var(--color-body);
+}
+
+.heading-gradient {
+  background-image: linear-gradient(0deg, #61646b 22.916666666666664%, #fff 75%);
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.navbar-shadow {
+  box-shadow: 0 1px 0 0 rgba(255,255,255,.06);
+}
+
+.btn-primary-shadow {
+  box-shadow: inset 0 1px 0 0 hsla(0,0%,100%,.2), 0 2px 8px 0 rgba(0,0,0,.16);
+}
+
+.btn-primary-shadow-hover:hover {
+  box-shadow: inset 0 1px 0 0 hsla(0,0%,100%,.2), 0 4px 16px 0 rgba(120, 8, 255, .4);
+}
+
+.btn-ghost-shadow {
+  box-shadow: inset 0 0 0 1px rgba(255,255,255,.1);
+}
+
+.btn-ghost-shadow-hover:hover {
+  box-shadow: inset 0 0 0 1px rgba(255,255,255,.2);
+}
+
+.btn-secondary-shadow {
+  box-shadow: inset 0 1px 0 0 hsla(0, 0%, 100%, .1);
+}
+
+.gradient-text {
+  background: linear-gradient(135deg, #7808ff 0%, #b84dff 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.hero-gradient {
+  background: radial-gradient(ellipse at top, rgba(120, 8, 255, 0.15) 0%, transparent 50%);
+}
+
+.card-hover {
+  transition: all 0.3s ease;
+}
+
+.card-hover:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 24px rgba(120, 8, 255, 0.2);
+}

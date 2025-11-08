@@ -1,0 +1,265 @@
+---
+import Layout from '../layouts/Layout.astro';
+import Navbar from '../components/Navbar.astro';
+import Footer from '../components/Footer.astro';
+---
+
+<Layout title="Contact Us - MoonTheSky" description="Get in touch with MoonTheSky for AI consulting and digital transformation services">
+    <Navbar />
+
+    <!-- Hero Section -->
+    <section class="relative pt-32 md:pt-40 lg:pt-48 pb-12 md:pb-20 px-4 md:px-8 overflow-hidden">
+        <!-- Background Gradient -->
+        <div class="absolute inset-0 hero-gradient"></div>
+
+        <div class="relative max-w-[1140px] mx-auto">
+            <div class="text-center mb-12">
+                <div class="inline-flex items-center gap-x-2 px-4 py-2 rounded-full border border-border-color bg-secondary mb-6">
+                    <i class="fas fa-envelope text-primary text-sm"></i>
+                    <span class="text-sm text-body">Get in Touch</span>
+                </div>
+
+                <h1 class="text-4xl md:text-6xl lg:text-display-2xl font-bold mb-6 leading-tight heading-gradient">
+                    Let's Build Something<br>
+                    Amazing Together
+                </h1>
+                <p class="text-base md:text-lg lg:text-xl text-body max-w-3xl mx-auto leading-relaxed">
+                    Have a project in mind? We'd love to hear from you.<br class="hidden md:block">
+                    Send us a message and we'll respond within 24 hours.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Form & Info Section -->
+    <section class="py-20 px-4 md:px-8">
+        <div class="max-w-[1140px] mx-auto">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12">
+                <!-- Contact Form -->
+                <div>
+                    <h2 class="text-2xl md:text-3xl font-bold mb-6 heading-gradient">
+                        Send Us a Message
+                    </h2>
+                    <form class="space-y-6">
+                        <!-- Name -->
+                        <div>
+                            <label for="name" class="block text-heading text-sm font-medium mb-2">Full Name *</label>
+                            <input
+                                type="text"
+                                id="name"
+                                name="name"
+                                required
+                                class="w-full px-4 py-3 bg-card-bg border border-border-color rounded-lg text-heading focus:outline-none focus:border-primary transition-all"
+                                placeholder="John Doe"
+                            >
+                        </div>
+
+                        <!-- Email -->
+                        <div>
+                            <label for="email" class="block text-heading text-sm font-medium mb-2">Email Address *</label>
+                            <input
+                                type="email"
+                                id="email"
+                                name="email"
+                                required
+                                class="w-full px-4 py-3 bg-card-bg border border-border-color rounded-lg text-heading focus:outline-none focus:border-primary transition-all"
+                                placeholder="john@company.com"
+                            >
+                        </div>
+
+                        <!-- Company -->
+                        <div>
+                            <label for="company" class="block text-heading text-sm font-medium mb-2">Company Name</label>
+                            <input
+                                type="text"
+                                id="company"
+                                name="company"
+                                class="w-full px-4 py-3 bg-card-bg border border-border-color rounded-lg text-heading focus:outline-none focus:border-primary transition-all"
+                                placeholder="Your Company"
+                            >
+                        </div>
+
+                        <!-- Service -->
+                        <div>
+                            <label for="service" class="block text-heading text-sm font-medium mb-2">Service Interested In *</label>
+                            <select
+                                id="service"
+                                name="service"
+                                required
+                                class="w-full px-4 py-3 bg-card-bg border border-border-color rounded-lg text-heading focus:outline-none focus:border-primary transition-all"
+                            >
+                                <option value="">Select a service</option>
+                                <option value="ai-consulting">AI Consulting</option>
+                                <option value="ai-development">AI Development</option>
+                                <option value="digital-transformation">Digital Transformation</option>
+                                <option value="training">Training & Workshop</option>
+                                <option value="other">Other</option>
+                            </select>
+                        </div>
+
+                        <!-- Message -->
+                        <div>
+                            <label for="message" class="block text-heading text-sm font-medium mb-2">Message *</label>
+                            <textarea
+                                id="message"
+                                name="message"
+                                required
+                                rows="5"
+                                class="w-full px-4 py-3 bg-card-bg border border-border-color rounded-lg text-heading focus:outline-none focus:border-primary transition-all resize-none"
+                                placeholder="Tell us about your project..."
+                            ></textarea>
+                        </div>
+
+                        <!-- Submit Button -->
+                        <button
+                            type="submit"
+                            class="w-full px-8 py-3.5 bg-primary text-heading text-base font-semibold rounded-lg btn-primary-shadow hover:bg-primary-hover hover:btn-primary-shadow-hover transition-all"
+                        >
+                            Send Message
+                        </button>
+
+                        <p class="text-body text-sm">
+                            By submitting this form, you agree to our <a href="#" class="text-primary hover:text-primary-hover">Privacy Policy</a>
+                        </p>
+                    </form>
+                </div>
+
+                <!-- Contact Info -->
+                <div>
+                    <h2 class="text-2xl md:text-3xl font-bold mb-6 heading-gradient">
+                        Contact Information
+                    </h2>
+                    <p class="text-body mb-8 leading-relaxed">
+                        Prefer to reach out directly? Here's how you can contact us. We're always happy to answer your questions and discuss your project needs.
+                    </p>
+
+                    <div class="space-y-6">
+                        <!-- Email -->
+                        <div class="flex items-start gap-4">
+                            <div class="w-12 h-12 bg-primary/10 rounded-lg flex items-center justify-center flex-shrink-0">
+                                <i class="fas fa-envelope text-primary text-xl"></i>
+                            </div>
+                            <div>
+                                <h3 class="text-heading font-semibold mb-1">Email Us</h3>
+                                <a href="mailto:hello@moonthesky.com" class="text-body hover:text-primary transition-all">
+                                    hello@moonthesky.com
+                                </a>
+                            </div>
+                        </div>
+
+                        <!-- Phone -->
+                        <div class="flex items-start gap-4">
+                            <div class="w-12 h-12 bg-accent-orange/10 rounded-lg flex items-center justify-center flex-shrink-0">
+                                <i class="fas fa-phone text-accent-orange text-xl"></i>
+                            </div>
+                            <div>
+                                <h3 class="text-heading font-semibold mb-1">Call Us</h3>
+                                <a href="tel:+628123456789" class="text-body hover:text-primary transition-all">
+                                    +62 812-3456-789
+                                </a>
+                            </div>
+                        </div>
+
+                        <!-- Location -->
+                        <div class="flex items-start gap-4">
+                            <div class="w-12 h-12 bg-primary/10 rounded-lg flex items-center justify-center flex-shrink-0">
+                                <i class="fas fa-map-marker-alt text-primary text-xl"></i>
+                            </div>
+                            <div>
+                                <h3 class="text-heading font-semibold mb-1">Visit Us</h3>
+                                <p class="text-body">
+                                    Jakarta, Indonesia<br>
+                                    (Remote-first team)
+                                </p>
+                            </div>
+                        </div>
+
+                        <!-- Business Hours -->
+                        <div class="flex items-start gap-4">
+                            <div class="w-12 h-12 bg-accent-orange/10 rounded-lg flex items-center justify-center flex-shrink-0">
+                                <i class="fas fa-clock text-accent-orange text-xl"></i>
+                            </div>
+                            <div>
+                                <h3 class="text-heading font-semibold mb-1">Business Hours</h3>
+                                <p class="text-body">
+                                    Monday - Friday: 9:00 AM - 6:00 PM (WIB)<br>
+                                    Saturday: 9:00 AM - 2:00 PM (WIB)<br>
+                                    Sunday: Closed
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Social Media -->
+                    <div class="mt-8 pt-8 border-t border-border-color">
+                        <h3 class="text-heading font-semibold mb-4">Follow Us</h3>
+                        <div class="flex gap-4">
+                            <a href="#" class="w-12 h-12 bg-secondary rounded-lg flex items-center justify-center hover:bg-primary hover:text-heading transition-all">
+                                <i class="fab fa-linkedin text-xl"></i>
+                            </a>
+                            <a href="#" class="w-12 h-12 bg-secondary rounded-lg flex items-center justify-center hover:bg-primary hover:text-heading transition-all">
+                                <i class="fab fa-twitter text-xl"></i>
+                            </a>
+                            <a href="#" class="w-12 h-12 bg-secondary rounded-lg flex items-center justify-center hover:bg-primary hover:text-heading transition-all">
+                                <i class="fab fa-instagram text-xl"></i>
+                            </a>
+                            <a href="#" class="w-12 h-12 bg-secondary rounded-lg flex items-center justify-center hover:bg-primary hover:text-heading transition-all">
+                                <i class="fab fa-github text-xl"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="py-20 px-4 md:px-8 bg-section-bg">
+        <div class="max-w-[840px] mx-auto">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl md:text-4xl font-bold mb-4 heading-gradient">
+                    Frequently Asked Questions
+                </h2>
+                <p class="text-body">
+                    Quick answers to common questions about working with us
+                </p>
+            </div>
+
+            <div class="space-y-4">
+                <!-- FAQ Item 1 -->
+                <div class="bg-card-bg border border-border-color rounded-xl p-6">
+                    <h3 class="text-heading font-semibold text-lg mb-3">How long does a typical project take?</h3>
+                    <p class="text-body text-sm">
+                        Project timelines vary based on scope and complexity. A typical AI consulting project takes 2-4 weeks, while full implementation projects range from 4-12 weeks. We provide detailed timelines during the initial consultation.
+                    </p>
+                </div>
+
+                <!-- FAQ Item 2 -->
+                <div class="bg-card-bg border border-border-color rounded-xl p-6">
+                    <h3 class="text-heading font-semibold text-lg mb-3">What is your pricing model?</h3>
+                    <p class="text-body text-sm">
+                        We offer flexible pricing models including project-based, monthly retainer, and hourly rates. Pricing depends on project scope, complexity, and timeline. Contact us for a customized quote based on your specific needs.
+                    </p>
+                </div>
+
+                <!-- FAQ Item 3 -->
+                <div class="bg-card-bg border border-border-color rounded-xl p-6">
+                    <h3 class="text-heading font-semibold text-lg mb-3">Do you offer ongoing support after project completion?</h3>
+                    <p class="text-body text-sm">
+                        Yes! We provide various support packages including 24/7 monitoring, regular maintenance, performance optimization, and feature enhancements. We're committed to your long-term success.
+                    </p>
+                </div>
+
+                <!-- FAQ Item 4 -->
+                <div class="bg-card-bg border border-border-color rounded-xl p-6">
+                    <h3 class="text-heading font-semibold text-lg mb-3">What industries do you work with?</h3>
+                    <p class="text-body text-sm">
+                        We work with businesses across various industries including finance, healthcare, retail, manufacturing, and technology. Our AI solutions are tailored to meet the unique challenges of each industry.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <Footer />
+</Layout>
